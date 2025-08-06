@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>时光印记</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-shadow {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- iOS 状态栏 -->
+    <div class="bg-white px-6 pt-3 pb-1">
+        <div class="flex justify-between items-center text-black text-sm font-medium">
+            <span>9:41</span>
+            <div class="flex items-center space-x-1">
+                <i class="fas fa-signal text-xs"></i>
+                <i class="fas fa-wifi text-xs"></i>
+                <div class="w-6 h-3 border border-black rounded-sm">
+                    <div class="w-4 h-2 bg-black rounded-sm m-0.5"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 主内容区域 -->
+    <div class="flex-1 pb-20">
+        <!-- 头部标题 -->
+        <div class="bg-white px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-900">时光印记</h1>
+                    <p class="text-gray-500 text-sm">记录生活的美好时光</p>
+                </div>
+                <div class="w-10 h-10 rounded-full btn-primary flex items-center justify-center">
+                    <i class="fas fa-plus text-white"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- 快速记录卡片 -->
+        <div class="px-6 py-4">
+            <div class="card-shadow rounded-3xl p-6 btn-gradient">
+                <div class="text-white">
+                    <h2 class="text-lg font-semibold mb-2">今天有什么新体验？</h2>
+                    <p class="text-white/80 text-sm mb-4">记录你的生活点滴</p>
+                    <button class="bg-white/20 hover:bg-white/30 px-4 py-2 rounded-full text-white text-sm font-medium backdrop-blur-sm border border-white/20">
+                        <i class="fas fa-edit mr-2"></i>记录一下
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 最近记录 -->
+        <div class="px-6">
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-lg font-semibold text-gray-900">最近记录</h3>
+                <button class="text-blue-500 text-sm">查看全部</button>
+            </div>
+            
+            <!-- 记录列表 -->
+            <div class="space-y-3">
+                <!-- 记录项1 -->
+                <div class="bg-white rounded-2xl p-4 card-shadow">
+                    <div class="flex items-start space-x-3">
+                        <div class="w-12 h-12 rounded-xl overflow-hidden flex-shrink-0">
+                            <img src="https://images.unsplash.com/photo-1518715068418-b67d8a5c2e12?w=100&h=100&fit=crop" alt="影音娱乐" class="w-full h-full object-cover">
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <div class="flex items-center space-x-2 mb-1">
+                                <span class="bg-red-100 text-red-600 px-2 py-0.5 rounded-full text-xs font-medium">影音娱乐</span>
+                                <span class="text-orange-500 text-xs">二刷</span>
+                            </div>
+                            <h4 class="font-medium text-gray-900 truncate">观看《阿凡达：水之道》</h4>
+                            <p class="text-gray-500 text-sm line-clamp-2">IMAX观影体验，二刷依然震撼画面呈现的是潘多拉星球海洋世界的奇幻景观...</p>
+                            <div class="flex items-center justify-between mt-2">
+                                <span class="text-xs text-gray-400">2024年1月8日 19:30</span>
+                                <div class="flex items-center space-x-1">
+                                    <span class="text-xs text-gray-400">朋友一人</span>
+                                    <span class="text-xs text-gray-400">1次后</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 记录项2 -->
+                <div class="bg-white rounded-2xl p-4 card-shadow">
+                    <div class="flex items-start space-x-3">
+                        <div class="w-12 h-12 rounded-xl overflow-hidden flex-shrink-0">
+                            <img src="https://images.unsplash.com/photo-1481833761820-0509d3217039?w=100&h=100&fit=crop" alt="美食品鉴" class="w-full h-full object-cover">
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <div class="flex items-center space-x-2 mb-1">
+                                <span class="bg-green-100 text-green-600 px-2 py-0.5 rounded-full text-xs font-medium">美食品鉴</span>
+                            </div>
+                            <h4 class="font-medium text-gray-900 truncate">品尝日式拉面</h4>
+                            <p class="text-gray-500 text-sm line-clamp-2">清淡鲜美，意犹未尽，配菜丰富，鸡蛋半熟刚好的感觉...</p>
+                            <div class="flex items-center justify-between mt-2">
+                                <span class="text-xs text-gray-400">2024年1月7日 12:30</span>
+                                <div class="flex items-center space-x-1">
+                                    <span class="text-xs text-gray-400">朋友一人</span>
+                                    <span class="text-xs text-gray-400">首次</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部导航栏 -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-100">
+        <div class="flex justify-around items-center py-2">
+            <div class="flex flex-col items-center py-1 px-3">
+                <i class="fas fa-home text-blue-500 text-lg mb-1"></i>
+                <span class="text-blue-500 text-xs font-medium">首页</span>
+            </div>
+            <div class="flex flex-col items-center py-1 px-3">
+                <i class="fas fa-th text-gray-400 text-lg mb-1"></i>
+                <span class="text-gray-400 text-xs">分类</span>
+            </div>
+            <div class="flex flex-col items-center py-1 px-3">
+                <i class="fas fa-chart-bar text-gray-400 text-lg mb-1"></i>
+                <span class="text-gray-400 text-xs">统计</span>
+            </div>
+            <div class="flex flex-col items-center py-1 px-3">
+                <i class="fas fa-user text-gray-400 text-lg mb-1"></i>
+                <span class="text-gray-400 text-xs">我的</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 

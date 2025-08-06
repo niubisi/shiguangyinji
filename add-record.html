@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>添加记录 - 时光印记</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif;
+        }
+        .card-shadow {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- iOS状态栏 -->
+    <div class="bg-white px-4 pt-3 pb-2">
+        <div class="flex justify-between items-center text-black text-sm font-medium">
+            <span>9:41</span>
+            <div class="flex items-center space-x-1">
+                <i class="fas fa-signal"></i>
+                <i class="fas fa-wifi"></i>
+                <i class="fas fa-battery-three-quarters"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- 导航栏 -->
+    <div class="bg-white px-4 py-3 border-b border-gray-100">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <i class="fas fa-arrow-left text-gray-600 text-lg"></i>
+                <div>
+                    <h1 class="text-lg font-bold text-gray-900">添加记录</h1>
+                    <p class="text-sm text-gray-500">记录你的美好体验</p>
+                </div>
+            </div>
+            <div class="flex items-center space-x-2">
+                <button class="bg-gray-100 hover:bg-gray-200 px-3 py-2 rounded-lg text-gray-600 text-sm">草稿</button>
+                <button class="btn-gradient px-4 py-2 rounded-lg text-white text-sm font-medium">发布</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="pb-20">
+        <!-- 体验类型选择 -->
+        <div class="px-4 py-4">
+            <div class="bg-white rounded-2xl p-4 card-shadow mb-4">
+                <h2 class="text-base font-semibold text-gray-900 mb-3">体验类型</h2>
+                <div class="grid grid-cols-2 gap-3">
+                    <button class="bg-blue-50 border-2 border-blue-200 p-3 rounded-xl text-center">
+                        <i class="fas fa-plus text-blue-500 text-lg mb-2"></i>
+                        <div class="text-sm font-medium text-blue-700">新体验</div>
+                        <div class="text-xs text-blue-500">首次记录</div>
+                    </button>
+                    <button class="bg-orange-50 border border-orange-200 p-3 rounded-xl text-center">
+                        <i class="fas fa-redo text-orange-500 text-lg mb-2"></i>
+                        <div class="text-sm font-medium text-orange-700">多次体验</div>
+                        <div class="text-xs text-orange-500">叠加记录</div>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 选择分类 -->
+        <div class="px-4 mb-4">
+            <div class="bg-white rounded-2xl p-4 card-shadow">
+                <h2 class="text-base font-semibold text-gray-900 mb-3">选择分类</h2>
+                <div class="grid grid-cols-3 gap-3">
+                    <!-- 影音娱乐 -->
+                    <div class="text-center p-3 rounded-xl bg-red-50 border-2 border-red-200">
+                        <div class="w-12 h-12 rounded-xl overflow-hidden mx-auto mb-2">
+                            <img src="https://images.unsplash.com/photo-1489599316546-1c5d581d2a42?w=100&h=100&fit=crop" alt="影音娱乐" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-sm font-medium text-red-700">影音娱乐</span>
+                    </div>
+                    
+                    <!-- 美食品鉴 -->
+                    <div class="text-center p-3 rounded-xl bg-gray-50 border border-gray-200">
+                        <div class="w-12 h-12 rounded-xl overflow-hidden mx-auto mb-2">
+                            <img src="https://images.unsplash.com/photo-1481833761820-0509d3217039?w=100&h=100&fit=crop" alt="美食品鉴" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-sm font-medium text-gray-600">美食品鉴</span>
+                    </div>
+                    
+                    <!-- 阅读学习 -->
+                    <div class="text-center p-3 rounded-xl bg-gray-50 border border-gray-200">
+                        <div class="w-12 h-12 rounded-xl overflow-hidden mx-auto mb-2">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="阅读学习" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-sm font-medium text-gray-600">阅读学习</span>
+                    </div>
+                    
+                    <!-- 户外运动 -->
+                    <div class="text-center p-3 rounded-xl bg-gray-50 border border-gray-200">
+                        <div class="w-12 h-12 rounded-xl overflow-hidden mx-auto mb-2">
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=100&h=100&fit=crop" alt="户外运动" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-sm font-medium text-gray-600">户外运动</span>
+                    </div>
+                    
+                    <!-- 旅行探索 -->
+                    <div class="text-center p-3 rounded-xl bg-gray-50 border border-gray-200">
+                        <div class="w-12 h-12 rounded-xl overflow-hidden mx-auto mb-2">
+                            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=100&h=100&fit=crop" alt="旅行探索" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-sm font-medium text-gray-600">旅行探索</span>
+                    </div>
+                    
+                    <!-- 艺术文化 -->
+                    <div class="text-center p-3 rounded-xl bg-gray-50 border border-gray-200">
+                        <div class="w-12 h-12 rounded-xl overflow-hidden mx-auto mb-2">
+                            <img src="https://images.unsplash.com/photo-1594736797933-d0d6b23db149?w=100&h=100&fit=crop" alt="艺术文化" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-sm font-medium text-gray-600">艺术文化</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 多次体验信息 -->
+        <div class="px-4 mb-4">
+            <div class="bg-orange-50 rounded-2xl p-4 card-shadow border border-orange-200">
+                <div class="flex items-center space-x-3 mb-3">
+                    <i class="fas fa-info-circle text-orange-500"></i>
+                    <span class="text-sm font-medium text-orange-700">检测到相似记录</span>
+                </div>
+                
+                <div class="bg-white rounded-xl p-3 mb-3">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-12 h-12 rounded-lg overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1518715068418-b67d8a5c2e12?w=100&h=100&fit=crop" alt="阿凡达" class="w-full h-full object-cover">
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="text-sm font-semibold text-gray-900">阿凡达：水之道</h4>
+                            <p class="text-xs text-gray-500">已有2次体验记录</p>
+                        </div>
+                        <div class="text-xs text-orange-600 font-medium">选择此项</div>
+                    </div>
+                </div>
+                
+                <div class="flex items-center justify-between">
+                    <span class="text-sm text-orange-600">将作为第3次体验记录</span>
+                    <button class="text-orange-600 text-sm font-medium">更改选择</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 基本信息 -->
+        <div class="px-4 mb-4">
+            <div class="bg-white rounded-2xl p-4 card-shadow">
+                <h2 class="text-base font-semibold text-gray-900 mb-4">基本信息</h2>
+                
+                <!-- 标题 -->
+                <div class="mb-4">
+                    <label class="block text-sm font-medium text-gray-700 mb-2">体验标题</label>
+                    <input type="text" placeholder="这次体验的标题..." value="IMAX重刷体验" class="w-full px-3 py-3 bg-gray-50 rounded-xl border-0 focus:ring-2 focus:ring-blue-500 focus:outline-none">
+                </div>
+                
+                <!-- 描述 -->
+                <div class="mb-4">
+                    <label class="block text-sm font-medium text-gray-700 mb-2">体验描述</label>
+                    <textarea placeholder="分享你的体验和感受..." rows="4" class="w-full px-3 py-3 bg-gray-50 rounded-xl border-0 focus:ring-2 focus:ring-blue-500 focus:outline-none resize-none">第三次观看，IMAX效果依然震撼！和老王一起重温经典。</textarea>
+                </div>
+                
+                <!-- 评分 -->
+                <div class="mb-4">
+                    <label class="block text-sm font-medium text-gray-700 mb-2">这次评分</label>
+                    <div class="flex items-center space-x-2">
+                        <div class="flex space-x-1">
+                            <i class="fas fa-star text-yellow-500 text-xl cursor-pointer"></i>
+                            <i class="fas fa-star text-yellow-500 text-xl cursor-pointer"></i>
+                            <i class="fas fa-star text-yellow-500 text-xl cursor-pointer"></i>
+                            <i class="fas fa-star text-yellow-500 text-xl cursor-pointer"></i>
+                            <i class="fas fa-star text-yellow-500 text-xl cursor-pointer"></i>
+                        </div>
+                        <span class="text-lg font-semibold text-gray-900 ml-3">5.0</span>
+                        <span class="text-sm text-gray-500 ml-2">(历史平均: 4.8)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 心情标签 -->
+        <div class="px-4 mb-4">
+            <div class="bg-white rounded-2xl p-4 card-shadow">
+                <h2 class="text-base font-semibold text-gray-900 mb-3">心情标签</h2>
+                <div class="flex flex-wrap gap-2 mb-3">
+                    <span class="bg-red-100 text-red-600 px-3 py-1 rounded-lg text-sm border-2 border-red-300">震撼</span>
+                    <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-lg text-sm border border-blue-200">怀念</span>
+                    <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-lg text-sm border border-gray-200">兴奋</span>
+                    <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-lg text-sm border border-gray-200">感动</span>
+                    <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-lg text-sm border border-gray-200">放松</span>
+                </div>
+                <div class="flex items-center">
+                    <input type="text" placeholder="添加自定义心情..." class="flex-1 px-3 py-2 bg-gray-50 rounded-lg border-0 focus:ring-2 focus:ring-blue-500 focus:outline-none text-sm">
+                    <button class="ml-2 text-blue-500 text-sm font-medium">添加</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 参与伙伴 -->
+        <div class="px-4 mb-4">
+            <div class="bg-white rounded-2xl p-4 card-shadow">
+                <h2 class="text-base font-semibold text-gray-900 mb-3">参与伙伴</h2>
+                
+                <!-- 已选择的伙伴 -->
+                <div class="mb-3">
+                    <div class="flex items-center space-x-3 p-2 bg-gray-50 rounded-xl">
+                        <div class="w-10 h-10 rounded-full overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&face=1" alt="老王" class="w-full h-full object-cover">
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="text-sm font-medium text-gray-900">老王</h4>
+                            <p class="text-xs text-gray-500">邻居 · 户外爱好者</p>
+                        </div>
+                        <button class="w-6 h-6 bg-red-100 rounded-full flex items-center justify-center">
+                            <i class="fas fa-times text-red-500 text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- 推荐伙伴 -->
+                <div class="mb-3">
+                    <h4 class="text-sm font-medium text-gray-700 mb-2">推荐伙伴</h4>
+                    <div class="flex space-x-3">
+                        <div class="text-center cursor-pointer">
+                            <div class="w-12 h-12 rounded-full overflow-hidden mb-1 border-2 border-gray-200">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&face=1" alt="小明" class="w-full h-full object-cover">
+                            </div>
+                            <span class="text-xs text-gray-600">小明</span>
+                        </div>
+                        <div class="text-center cursor-pointer">
+                            <div class="w-12 h-12 rounded-full overflow-hidden mb-1 border-2 border-gray-200">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b547?w=100&h=100&fit=crop&face=1" alt="小红" class="w-full h-full object-cover">
+                            </div>
+                            <span class="text-xs text-gray-600">小红</span>
+                        </div>
+                        <div class="text-center cursor-pointer">
+                            <div class="w-12 h-12 rounded-full border-2 border-dashed border-gray-300 flex items-center justify-center mb-1">
+                                <i class="fas fa-plus text-gray-400"></i>
+                            </div>
+                            <span class="text-xs text-gray-600">添加</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 历史参与情况 -->
+                <div class="bg-blue-50 rounded-xl p-3">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fas fa-history text-blue-500 text-sm"></i>
+                        <span class="text-sm font-medium text-blue-700">历史参与</span>
+                    </div>
+                    <div class="text-xs text-blue-600">
+                        第1次：与小明一起 • 第2次：与小红一起 • 本次：与老王一起
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 时间地点 -->
+        <div class="px-4 mb-4">
+            <div class="bg-white rounded-2xl p-4 card-shadow">
+                <h2 class="text-base font-semibold text-gray-900 mb-4">时间地点</h2>
+                
+                <!-- 时间 -->
+                <div class="mb-4">
+                    <label class="block text-sm font-medium text-gray-700 mb-2">体验时间</label>
+                    <div class="flex items-center space-x-3">
+                        <div class="flex-1 bg-gray-50 rounded-xl px-3 py-3">
+                            <div class="flex items-center">
+                                <i class="fas fa-calendar text-gray-400 mr-2"></i>
+                                <span class="text-gray-900">2024年1月8日</span>
+                            </div>
+                        </div>
+                        <div class="flex-1 bg-gray-50 rounded-xl px-3 py-3">
+                            <div class="flex items-center">
+                                <i class="fas fa-clock text-gray-400 mr-2"></i>
+                                <span class="text-gray-900">19:30</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 地点 -->
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">地点</label>
+                    <div class="bg-gray-50 rounded-xl px-3 py-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-gray-400 mr-2"></i>
+                            <input type="text" placeholder="添加地点..." value="万达影城IMAX厅" class="flex-1 text-gray-900 border-0 focus:ring-0 focus:outline-none bg-transparent">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 添加图片 -->
+        <div class="px-4 mb-4">
+            <div class="bg-white rounded-2xl p-4 card-shadow">
+                <h2 class="text-base font-semibold text-gray-900 mb-3">添加图片</h2>
+                <div class="grid grid-cols-3 gap-3">
+                    <!-- 已有图片 -->
+                    <div class="aspect-square rounded-xl overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1518715068418-b67d8a5c2e12?w=200&h=200&fit=crop" alt="图片1" class="w-full h-full object-cover">
+                        <button class="absolute top-2 right-2 w-6 h-6 bg-red-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-times text-white text-xs"></i>
+                        </button>
+                    </div>
+                    
+                    <!-- 添加图片按钮 -->
+                    <div class="aspect-square bg-gray-100 rounded-xl flex items-center justify-center border-2 border-dashed border-gray-300 cursor-pointer">
+                        <div class="text-center">
+                            <i class="fas fa-camera text-gray-400 text-xl mb-2"></i>
+                            <p class="text-gray-400 text-xs">添加图片</p>
+                        </div>
+                    </div>
+                    
+                    <!-- 从相册选择 -->
+                    <div class="aspect-square bg-gray-100 rounded-xl flex items-center justify-center border-2 border-dashed border-gray-300 cursor-pointer">
+                        <div class="text-center">
+                            <i class="fas fa-images text-gray-400 text-xl mb-2"></i>
+                            <p class="text-gray-400 text-xs">相册</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 对比历史体验 -->
+        <div class="px-4 mb-4">
+            <div class="bg-white rounded-2xl p-4 card-shadow">
+                <h2 class="text-base font-semibold text-gray-900 mb-3">对比历史体验</h2>
+                
+                <div class="space-y-3">
+                    <!-- 第2次体验 -->
+                    <div class="bg-gray-50 rounded-xl p-3">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-sm font-medium text-gray-900">第2次体验</span>
+                            <span class="text-xs text-gray-500">2023.6.15</span>
+                        </div>
+                        <div class="flex items-center space-x-2 mb-2">
+                            <div class="flex items-center text-yellow-500">
+                                <i class="fas fa-star text-xs mr-1"></i>
+                                <span class="text-xs">4.5</span>
+                            </div>
+                            <span class="text-xs text-gray-500">家庭观影</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <div class="w-5 h-5 rounded-full overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b547?w=50&h=50&fit=crop&face=1" alt="小红" class="w-full h-full object-cover">
+                            </div>
+                            <span class="text-xs text-gray-600">与小红一起</span>
+                        </div>
+                    </div>
+                    
+                    <!-- 第1次体验 -->
+                    <div class="bg-gray-50 rounded-xl p-3">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-sm font-medium text-gray-900">第1次体验</span>
+                            <span class="text-xs text-gray-500">2022.12.16</span>
+                        </div>
+                        <div class="flex items-center space-x-2 mb-2">
+                            <div class="flex items-center text-yellow-500">
+                                <i class="fas fa-star text-xs mr-1"></i>
+                                <span class="text-xs">4.8</span>
+                            </div>
+                            <span class="text-xs text-gray-500">首映体验</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <div class="w-5 h-5 rounded-full overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop&face=1" alt="小明" class="w-full h-full object-cover">
+                            </div>
+                            <span class="text-xs text-gray-600">与小明一起</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部导航 -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-100 px-4 py-2">
+        <div class="flex justify-around">
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-home text-gray-400"></i>
+                <span class="text-xs text-gray-400">首页</span>
+            </div>
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-th text-gray-400"></i>
+                <span class="text-xs text-gray-400">分类</span>
+            </div>
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-plus-circle text-blue-500 text-xl"></i>
+                <span class="text-xs text-blue-500">记录</span>
+            </div>
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-chart-bar text-gray-400"></i>
+                <span class="text-xs text-gray-400">统计</span>
+            </div>
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-user text-gray-400"></i>
+                <span class="text-xs text-gray-400">我的</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 

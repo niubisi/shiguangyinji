@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人中心 - iPad版</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif;
+        }
+        .card-shadow {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .profile-gradient {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- iPad状态栏 -->
+    <div class="bg-white px-8 pt-4 pb-2">
+        <div class="flex justify-between items-center text-black text-base font-medium">
+            <span>9:41</span>
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-signal"></i>
+                <i class="fas fa-wifi"></i>
+                <div class="w-8 h-4 border border-black rounded-sm">
+                    <div class="w-6 h-3 bg-black rounded-sm m-0.5"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 头部 -->
+    <div class="bg-white px-8 py-6 border-b border-gray-100">
+        <div class="flex items-center justify-between">
+            <div>
+                <h1 class="text-3xl font-bold text-gray-900">个人中心</h1>
+                <p class="text-gray-500 text-lg">管理你的个人信息和设置</p>
+            </div>
+            <div class="flex items-center space-x-4">
+                <button class="bg-gray-100 hover:bg-gray-200 p-3 rounded-xl">
+                    <i class="fas fa-bell text-gray-600"></i>
+                </button>
+                <button class="bg-gray-100 hover:bg-gray-200 p-3 rounded-xl">
+                    <i class="fas fa-cog text-gray-600"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="p-8">
+        <!-- 用户资料卡片 -->
+        <div class="mb-8">
+            <div class="profile-gradient rounded-3xl p-8 card-shadow">
+                <div class="text-white">
+                    <div class="flex items-center space-x-8 mb-8">
+                        <div class="w-32 h-32 rounded-full overflow-hidden border-4 border-white/20 flex-shrink-0">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&face=1" alt="张小明" class="w-full h-full object-cover">
+                        </div>
+                        <div class="flex-1">
+                            <h2 class="text-3xl font-bold mb-3">张小明</h2>
+                            <p class="text-white/90 text-lg mb-4">生活记录达人，已坚持记录 365 天</p>
+                            <div class="flex space-x-4">
+                                <button class="bg-white/20 hover:bg-white/30 px-6 py-3 rounded-2xl text-white font-medium backdrop-blur-sm border border-white/20">
+                                    <i class="fas fa-edit mr-2"></i>编辑个人资料
+                                </button>
+                                <button class="bg-white/20 hover:bg-white/30 px-6 py-3 rounded-2xl text-white font-medium backdrop-blur-sm border border-white/20">
+                                    <i class="fas fa-share mr-2"></i>分享名片
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-3 gap-8 text-center">
+                            <div>
+                                <div class="text-4xl font-bold mb-2">324</div>
+                                <div class="text-white/80">总记录</div>
+                            </div>
+                            <div>
+                                <div class="text-4xl font-bold mb-2">24</div>
+                                <div class="text-white/80">好友</div>
+                            </div>
+                            <div>
+                                <div class="text-4xl font-bold mb-2">4.5</div>
+                                <div class="text-white/80">平均评分</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-3 gap-8">
+            <!-- 左侧：成就徽章 -->
+            <div class="space-y-6">
+                <!-- 成就徽章 -->
+                <div class="bg-white rounded-3xl p-6 card-shadow">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-6">成就徽章</h3>
+                    
+                    <div class="grid grid-cols-2 gap-4">
+                        <!-- 记录达人 -->
+                        <div class="bg-gradient-to-br from-yellow-100 to-yellow-200 rounded-2xl p-4 text-center">
+                            <div class="w-16 h-16 bg-yellow-500 rounded-2xl flex items-center justify-center mx-auto mb-3">
+                                <i class="fas fa-trophy text-white text-2xl"></i>
+                            </div>
+                            <span class="text-sm font-semibold text-yellow-700">记录达人</span>
+                            <p class="text-xs text-yellow-600 mt-1">连续记录365天</p>
+                        </div>
+
+                        <!-- 社交达人 -->
+                        <div class="bg-gradient-to-br from-green-100 to-green-200 rounded-2xl p-4 text-center">
+                            <div class="w-16 h-16 bg-green-500 rounded-2xl flex items-center justify-center mx-auto mb-3">
+                                <i class="fas fa-users text-white text-2xl"></i>
+                            </div>
+                            <span class="text-sm font-semibold text-green-700">社交达人</span>
+                            <p class="text-xs text-green-600 mt-1">24位伙伴</p>
+                        </div>
+
+                        <!-- 坚持之星 -->
+                        <div class="bg-gradient-to-br from-blue-100 to-blue-200 rounded-2xl p-4 text-center">
+                            <div class="w-16 h-16 bg-blue-500 rounded-2xl flex items-center justify-center mx-auto mb-3">
+                                <i class="fas fa-star text-white text-2xl"></i>
+                            </div>
+                            <span class="text-sm font-semibold text-blue-700">坚持之星</span>
+                            <p class="text-xs text-blue-600 mt-1">活跃度89%</p>
+                        </div>
+
+                        <!-- 品味专家 -->
+                        <div class="bg-gradient-to-br from-purple-100 to-purple-200 rounded-2xl p-4 text-center">
+                            <div class="w-16 h-16 bg-purple-500 rounded-2xl flex items-center justify-center mx-auto mb-3">
+                                <i class="fas fa-gem text-white text-2xl"></i>
+                            </div>
+                            <span class="text-sm font-semibold text-purple-700">品味专家</span>
+                            <p class="text-xs text-purple-600 mt-1">平均4.5分</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 最近活动 -->
+                <div class="bg-white rounded-3xl p-6 card-shadow">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">最近活动</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-2 h-2 bg-green-500 rounded-full"></div>
+                            <span class="text-sm text-gray-600">添加了新记录《阿凡达：水之道》</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-2 h-2 bg-blue-500 rounded-full"></div>
+                            <span class="text-sm text-gray-600">获得了"坚持之星"徽章</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-2 h-2 bg-purple-500 rounded-full"></div>
+                            <span class="text-sm text-gray-600">添加了新伙伴"小李"</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-2 h-2 bg-orange-500 rounded-full"></div>
+                            <span class="text-sm text-gray-600">完成了本月记录目标</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 中间：功能菜单 -->
+            <div class="space-y-6">
+                <!-- 数据管理 -->
+                <div class="bg-white rounded-3xl p-6 card-shadow">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">数据管理</h3>
+                    <div class="space-y-3">
+                        <button class="w-full flex items-center justify-between p-4 rounded-2xl hover:bg-gray-50 transition-colors">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center">
+                                    <i class="fas fa-database text-blue-500"></i>
+                                </div>
+                                <div class="text-left">
+                                    <h4 class="font-medium text-gray-900">数据备份</h4>
+                                    <p class="text-gray-500 text-sm">备份你的记录数据</p>
+                                </div>
+                            </div>
+                            <i class="fas fa-chevron-right text-gray-400"></i>
+                        </button>
+
+                        <button class="w-full flex items-center justify-between p-4 rounded-2xl hover:bg-gray-50 transition-colors">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-10 h-10 bg-green-100 rounded-xl flex items-center justify-center">
+                                    <i class="fas fa-download text-green-500"></i>
+                                </div>
+                                <div class="text-left">
+                                    <h4 class="font-medium text-gray-900">数据导出</h4>
+                                    <p class="text-gray-500 text-sm">导出为多种格式</p>
+                                </div>
+                            </div>
+                            <i class="fas fa-chevron-right text-gray-400"></i>
+                        </button>
+
+                        <button class="w-full flex items-center justify-between p-4 rounded-2xl hover:bg-gray-50 transition-colors">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-10 h-10 bg-purple-100 rounded-xl flex items-center justify-center">
+                                    <i class="fas fa-sync text-purple-500"></i>
+                                </div>
+                                <div class="text-left">
+                                    <h4 class="font-medium text-gray-900">同步设置</h4>
+                                    <p class="text-gray-500 text-sm">云端同步配置</p>
+                                </div>
+                            </div>
+                            <i class="fas fa-chevron-right text-gray-400"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 应用设置 -->
+                <div class="bg-white rounded-3xl p-6 card-shadow">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">应用设置</h3>
+                    <div class="space-y-3">
+                        <button class="w-full flex items-center justify-between p-4 rounded-2xl hover:bg-gray-50 transition-colors">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-10 h-10 bg-orange-100 rounded-xl flex items-center justify-center">
+                                    <i class="fas fa-sliders-h text-orange-500"></i>
+                                </div>
+                                <div class="text-left">
+                                    <h4 class="font-medium text-gray-900">偏好设置</h4>
+                                    <p class="text-gray-500 text-sm">个性化你的体验</p>
+                                </div>
+                            </div>
+                            <i class="fas fa-chevron-right text-gray-400"></i>
+                        </button>
+
+                        <button class="w-full flex items-center justify-between p-4 rounded-2xl hover:bg-gray-50 transition-colors">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-10 h-10 bg-red-100 rounded-xl flex items-center justify-center">
+                                    <i class="fas fa-shield-alt text-red-500"></i>
+                                </div>
+                                <div class="text-left">
+                                    <h4 class="font-medium text-gray-900">隐私安全</h4>
+                                    <p class="text-gray-500 text-sm">保护隐私数据</p>
+                                </div>
+                            </div>
+                            <i class="fas fa-chevron-right text-gray-400"></i>
+                        </button>
+
+                        <button class="w-full flex items-center justify-between p-4 rounded-2xl hover:bg-gray-50 transition-colors">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-10 h-10 bg-gray-100 rounded-xl flex items-center justify-center">
+                                    <i class="fas fa-info-circle text-gray-500"></i>
+                                </div>
+                                <div class="text-left">
+                                    <h4 class="font-medium text-gray-900">关于应用</h4>
+                                    <p class="text-gray-500 text-sm">版本信息和帮助</p>
+                                </div>
+                            </div>
+                            <i class="fas fa-chevron-right text-gray-400"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 右侧：统计信息和快捷操作 -->
+            <div class="space-y-6">
+                <!-- 数据统计 -->
+                <div class="bg-white rounded-3xl p-6 card-shadow">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-6">数据统计</h3>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-600">本月记录</span>
+                            <span class="text-2xl font-bold text-blue-500">42</span>
+                        </div>
+                        <div class="w-full bg-gray-100 rounded-full h-2">
+                            <div class="bg-blue-500 h-2 rounded-full" style="width: 84%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-600">活跃天数</span>
+                            <span class="text-2xl font-bold text-green-500">28</span>
+                        </div>
+                        <div class="w-full bg-gray-100 rounded-full h-2">
+                            <div class="bg-green-500 h-2 rounded-full" style="width: 90%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-600">伙伴互动</span>
+                            <span class="text-2xl font-bold text-purple-500">156</span>
+                        </div>
+                        <div class="w-full bg-gray-100 rounded-full h-2">
+                            <div class="bg-purple-500 h-2 rounded-full" style="width: 78%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 快捷操作 -->
+                <div class="bg-white rounded-3xl p-6 card-shadow">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">快捷操作</h3>
+                    <div class="space-y-3">
+                        <button class="w-full btn-gradient py-4 rounded-2xl text-white font-medium text-lg">
+                            <i class="fas fa-plus mr-2"></i>快速记录
+                        </button>
+                        <button class="w-full bg-blue-50 hover:bg-blue-100 py-4 rounded-2xl text-blue-600 font-medium">
+                            <i class="fas fa-chart-bar mr-2"></i>查看统计
+                        </button>
+                        <button class="w-full bg-green-50 hover:bg-green-100 py-4 rounded-2xl text-green-600 font-medium">
+                            <i class="fas fa-users mr-2"></i>管理伙伴
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 使用技巧 -->
+                <div class="bg-white rounded-3xl p-6 card-shadow">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">使用技巧</h3>
+                    <div class="space-y-3">
+                        <div class="bg-blue-50 p-3 rounded-xl">
+                            <p class="text-sm text-blue-700 font-medium">💡 技巧1</p>
+                            <p class="text-sm text-blue-600">使用标签让记录更容易搜索</p>
+                        </div>
+                        <div class="bg-green-50 p-3 rounded-xl">
+                            <p class="text-sm text-green-700 font-medium">🎯 技巧2</p>
+                            <p class="text-sm text-green-600">定期备份数据保证安全</p>
+                        </div>
+                        <div class="bg-purple-50 p-3 rounded-xl">
+                            <p class="text-sm text-purple-700 font-medium">📊 技巧3</p>
+                            <p class="text-sm text-purple-600">查看统计分析了解习惯</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 

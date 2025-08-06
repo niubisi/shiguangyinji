@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>时光印记 - 完整高保真原型（iPhone + iPad双模式）</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif;
+        }
+        .phone-container {
+            width: 390px;
+            height: 844px;
+            background: #000;
+            border-radius: 40px;
+            padding: 8px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            margin: 20px;
+            position: relative;
+        }
+        .phone-screen {
+            width: 100%;
+            height: 100%;
+            border-radius: 32px;
+            overflow: hidden;
+            background: #fff;
+        }
+        .ipad-container {
+            width: 834px;
+            height: 1194px;
+            background: #000;
+            border-radius: 20px;
+            padding: 8px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+            margin: 20px;
+            position: relative;
+        }
+        .ipad-screen {
+            width: 100%;
+            height: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            background: #fff;
+        }
+        .ipad-landscape-container {
+            width: 1194px;
+            height: 834px;
+            background: #000;
+            border-radius: 20px;
+            padding: 8px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+            margin: 20px;
+            position: relative;
+        }
+        .ipad-landscape-screen {
+            width: 100%;
+            height: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            background: #fff;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        .prototype-grid-phone {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(390px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            justify-items: center;
+        }
+        .prototype-grid-ipad {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(834px, 1fr));
+            gap: 30px;
+            padding: 30px;
+            justify-items: center;
+        }
+        .prototype-grid-ipad-landscape {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(1194px, 1fr));
+            gap: 40px;
+            padding: 40px;
+            justify-items: center;
+        }
+        .prototype-title {
+            text-align: center;
+            color: white;
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+        .prototype-title-ipad {
+            text-align: center;
+            color: white;
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+        .prototype-title-landscape {
+            text-align: center;
+            color: white;
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 25px;
+            text-shadow: 0 4px 12px rgba(0,0,0,0.4);
+        }
+        .section-divider {
+            background: rgba(255,255,255,0.2);
+            height: 2px;
+            margin: 60px auto;
+            max-width: 1200px;
+            border-radius: 1px;
+        }
+        .device-section-title {
+            text-align: center;
+            color: white;
+            font-size: 48px;
+            font-weight: 800;
+            margin: 40px 0 20px 0;
+            text-shadow: 0 4px 12px rgba(0,0,0,0.4);
+        }
+        .device-section-subtitle {
+            text-align: center;
+            color: rgba(255,255,255,0.9);
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 40px;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="min-h-screen">
+        <div class="text-center py-12">
+            <h1 class="text-6xl font-bold text-white mb-6">时光印记</h1>
+            <p class="text-white/90 text-2xl mb-4">完整高保真原型设计</p>
+            <p class="text-white/80 text-lg">采用 Tran Mau Tri Tam 极简设计风格 · 支持iPhone + iPad双模式（竖版+横版）</p>
+        </div>
+        
+        <!-- iPhone版本 -->
+        <div class="device-section-title">📱 iPhone 15 Pro 版本</div>
+        <div class="device-section-subtitle">390 × 844 像素 · 移动端优化设计</div>
+        
+        <div class="prototype-grid-phone">
+            <!-- 首页 -->
+            <div class="phone-container">
+                <div class="prototype-title">首页 - 记录印记</div>
+                <div class="phone-screen">
+                    <iframe src="home.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- 添加记录 -->
+            <div class="phone-container">
+                <div class="prototype-title">添加记录</div>
+                <div class="phone-screen">
+                    <iframe src="add-record.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- 分类浏览 -->
+            <div class="phone-container">
+                <div class="prototype-title">分类浏览</div>
+                <div class="phone-screen">
+                    <iframe src="categories.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- 数据统计 -->
+            <div class="phone-container">
+                <div class="prototype-title">数据统计</div>
+                <div class="phone-screen">
+                    <iframe src="statistics.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- 记录详情 -->
+            <div class="phone-container">
+                <div class="prototype-title">记录详情</div>
+                <div class="phone-screen">
+                    <iframe src="record-detail.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- 伙伴管理 -->
+            <div class="phone-container">
+                <div class="prototype-title">伙伴管理</div>
+                <div class="phone-screen">
+                    <iframe src="partners.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- 时间轴 -->
+            <div class="phone-container">
+                <div class="prototype-title">时间轴</div>
+                <div class="phone-screen">
+                    <iframe src="timeline.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- 个人中心 -->
+            <div class="phone-container">
+                <div class="prototype-title">个人中心</div>
+                <div class="phone-screen">
+                    <iframe src="profile.html"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- 分隔线 -->
+        <div class="section-divider"></div>
+        
+        <!-- iPad竖版 -->
+        <div class="device-section-title">💻 iPad Pro 11" 竖版</div>
+        <div class="device-section-subtitle">834 × 1194 像素 · 大屏幕优化设计 · 多栏布局</div>
+        
+        <div class="prototype-grid-ipad">
+            <!-- iPad首页 -->
+            <div class="ipad-container">
+                <div class="prototype-title-ipad">首页 - 侧边栏布局</div>
+                <div class="ipad-screen">
+                    <iframe src="home-ipad.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- iPad添加记录 -->
+            <div class="ipad-container">
+                <div class="prototype-title-ipad">添加记录 - 双栏布局</div>
+                <div class="ipad-screen">
+                    <iframe src="add-record-ipad.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- iPad分类浏览 -->
+            <div class="ipad-container">
+                <div class="prototype-title-ipad">分类浏览 - 左右分栏</div>
+                <div class="ipad-screen">
+                    <iframe src="categories-ipad.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- iPad数据统计 -->
+            <div class="ipad-container">
+                <div class="prototype-title-ipad">数据统计 - 三栏布局</div>
+                <div class="ipad-screen">
+                    <iframe src="statistics-ipad.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- iPad记录详情 -->
+            <div class="ipad-container">
+                <div class="prototype-title-ipad">记录详情 - 详细布局</div>
+                <div class="ipad-screen">
+                    <iframe src="record-detail-ipad.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- iPad伙伴管理 -->
+            <div class="ipad-container">
+                <div class="prototype-title-ipad">伙伴管理 - 网格布局</div>
+                <div class="ipad-screen">
+                    <iframe src="partners-ipad.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- iPad时间轴 -->
+            <div class="ipad-container">
+                <div class="prototype-title-ipad">时间轴 - 筛选+内容</div>
+                <div class="ipad-screen">
+                    <iframe src="timeline-ipad.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- iPad个人中心 -->
+            <div class="ipad-container">
+                <div class="prototype-title-ipad">个人中心 - 三栏布局</div>
+                <div class="ipad-screen">
+                    <iframe src="profile-ipad.html"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- 分隔线 -->
+        <div class="section-divider"></div>
+        
+        <!-- 功能增强页面 -->
+        <div class="device-section-title">⚙️ 功能增强页面</div>
+        <div class="device-section-subtitle">开发者赞赏 · 多次感受 · 个人中心 · 日历视图</div>
+        
+        <div class="prototype-grid-phone">
+            <!-- 开发者赞赏 -->
+            <div class="phone-container">
+                <div class="prototype-title">开发者赞赏 - 支持开发</div>
+                <div class="phone-screen">
+                    <iframe src="premium-purchase.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- 伙伴设置 -->
+            <div class="phone-container">
+                <div class="prototype-title">伙伴设置 - 自定义头像</div>
+                <div class="phone-screen">
+                    <iframe src="partner-settings.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- 分类设置 -->
+            <div class="phone-container">
+                <div class="prototype-title">分类设置 - 个性化配置</div>
+                <div class="phone-screen">
+                    <iframe src="category-settings.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- 日历视图 -->
+            <div class="phone-container">
+                <div class="prototype-title">时光日历 - 月视图展示</div>
+                <div class="phone-screen">
+                    <iframe src="calendar-view.html"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- 分隔线 -->
+        <div class="section-divider"></div>
+
+        <!-- 独立功能页面 -->
+        <div class="device-section-title">📱 独立功能页面</div>
+        <div class="device-section-subtitle">单页面模块 · 便于对比开发 · 逐一实现</div>
+        
+        <div class="prototype-grid-phone">
+            <!-- 首页头部 -->
+            <div class="phone-container">
+                <div class="prototype-title">首页头部 - 统计概览</div>
+                <div class="phone-screen">
+                    <iframe src="home-header.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- 最近记录 -->
+            <div class="phone-container">
+                <div class="prototype-title">最近记录 - 记录列表</div>
+                <div class="phone-screen">
+                    <iframe src="recent-records.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- 记录头部 -->
+            <div class="phone-container">
+                <div class="prototype-title">记录头部 - 详情概览</div>
+                <div class="phone-screen">
+                    <iframe src="record-header.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- 体验时间线 -->
+            <div class="phone-container">
+                <div class="prototype-title">体验时间线 - 多次体验</div>
+                <div class="phone-screen">
+                    <iframe src="experience-timeline.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- 添加记录基本信息 -->
+            <div class="phone-container">
+                <div class="prototype-title">添加记录 - 基本信息</div>
+                <div class="phone-screen">
+                    <iframe src="add-record-basic.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- 选择伙伴 -->
+            <div class="phone-container">
+                <div class="prototype-title">选择伙伴 - 智能推荐</div>
+                <div class="phone-screen">
+                    <iframe src="select-partners.html"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- 分隔线 -->
+        <div class="section-divider"></div>
+        
+        <!-- iPad横版 -->
+        <div class="device-section-title">🖥️ iPad Pro 11" 横版</div>
+        <div class="device-section-subtitle">1194 × 834 像素 · 宽屏优化设计 · 极致多栏布局</div>
+        
+        <div class="prototype-grid-ipad-landscape">
+            <!-- iPad横版首页 -->
+            <div class="ipad-landscape-container">
+                <div class="prototype-title-landscape">首页 - 三栏宽屏布局</div>
+                <div class="ipad-landscape-screen">
+                    <iframe src="home-ipad-landscape.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- iPad横版添加记录 -->
+            <div class="ipad-landscape-container">
+                <div class="prototype-title-landscape">添加记录 - 三栏工作流</div>
+                <div class="ipad-landscape-screen">
+                    <iframe src="add-record-ipad-landscape.html"></iframe>
+                </div>
+            </div>
+            
+            <!-- iPad横版数据统计 -->
+            <div class="ipad-landscape-container">
+                <div class="prototype-title-landscape">数据统计 - 仪表板布局</div>
+                <div class="ipad-landscape-screen">
+                    <iframe src="statistics-ipad-landscape.html"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- 底部说明 -->
+        <div class="text-center py-16">
+            <div class="max-w-6xl mx-auto text-white/90">
+                <h2 class="text-4xl font-bold mb-8">✨ 完整功能体系展示</h2>
+                <div class="grid grid-cols-2 gap-8 text-left mb-8">
+                    <div class="bg-white/10 rounded-3xl p-6 backdrop-blur-sm">
+                        <h3 class="text-xl font-bold mb-4 text-center">📱 三平台设计特色</h3>
+                        <div class="space-y-3 text-sm">
+                            <div>
+                                <span class="font-medium text-blue-300">iPhone:</span> 单栏布局，触控优化，简洁高效
+                            </div>
+                            <div>
+                                <span class="font-medium text-purple-300">iPad竖版:</span> 双栏布局，空间平衡，功能丰富
+                            </div>
+                            <div>
+                                <span class="font-medium text-green-300">iPad横版:</span> 三栏布局，桌面级体验，专业高效
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white/10 rounded-3xl p-6 backdrop-blur-sm">
+                        <h3 class="text-xl font-bold mb-4 text-center">🚀 核心功能创新</h3>
+                        <ul class="space-y-2 text-sm">
+                            <li>• <strong>开发者赞赏系统</strong> - 纯自愿支持开发团队</li>
+                            <li>• <strong>多次感受评分</strong> - 同一事件追加评价体验</li>
+                            <li>• <strong>伙伴自定义头像</strong> - 个性化伙伴管理</li>
+                            <li>• <strong>分类自定义设置</strong> - 图片、颜色、图标</li>
+                            <li>• <strong>时光日历视图</strong> - 月/周/日多维度展示</li>
+                            <li>• <strong>智能关联推荐</strong> - 相似体验自动检测</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-4 gap-6 mb-8">
+                    <div class="bg-white/10 rounded-3xl p-6 backdrop-blur-sm text-center">
+                        <h3 class="text-xl font-bold mb-4">📱 iPhone版本</h3>
+                        <ul class="space-y-2 text-sm">
+                            <li>• 单栏纵向布局</li>
+                            <li>• 底部导航栏</li>
+                            <li>• 触控优化设计</li>
+                            <li>• 大按钮交互</li>
+                            <li>• 聚焦核心功能</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white/10 rounded-3xl p-6 backdrop-blur-sm text-center">
+                        <h3 class="text-xl font-bold mb-4">💻 iPad竖版</h3>
+                        <ul class="space-y-2 text-sm">
+                            <li>• 侧边栏导航</li>
+                            <li>• 双栏分屏布局</li>
+                            <li>• 悬停效果增强</li>
+                            <li>• 信息密度适中</li>
+                            <li>• 平衡功能与美观</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white/10 rounded-3xl p-6 backdrop-blur-sm text-center">
+                        <h3 class="text-xl font-bold mb-4">🖥️ iPad横版</h3>
+                        <ul class="space-y-2 text-sm">
+                            <li>• 三栏宽屏布局</li>
+                            <li>• 仪表板界面</li>
+                            <li>• 桌面级体验</li>
+                            <li>• 多任务处理</li>
+                            <li>• 专业工作流程</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white/10 rounded-3xl p-6 backdrop-blur-sm text-center">
+                        <h3 class="text-xl font-bold mb-4">⚙️ 功能增强</h3>
+                        <ul class="space-y-2 text-sm">
+                            <li>• 开发者赞赏支持</li>
+                            <li>• 多次感受评分</li>
+                            <li>• 简约丰富个人中心</li>
+                            <li>• 时光日历视图</li>
+                            <li>• 伙伴分类自定义</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mt-8 text-center">
+                    <div class="grid grid-cols-3 gap-6 mb-6">
+                        <div class="bg-white/5 rounded-2xl p-4">
+                            <div class="text-2xl font-bold text-blue-400 mb-2">390×844</div>
+                            <div class="text-sm">iPhone 15 Pro</div>
+                        </div>
+                        <div class="bg-white/5 rounded-2xl p-4">
+                            <div class="text-2xl font-bold text-purple-400 mb-2">834×1194</div>
+                            <div class="text-sm">iPad Pro 竖版</div>
+                        </div>
+                        <div class="bg-white/5 rounded-2xl p-4">
+                            <div class="text-2xl font-bold text-green-400 mb-2">1194×834</div>
+                            <div class="text-sm">iPad Pro 横版</div>
+                        </div>
+                    </div>
+                    <p class="text-xl">🎯 功能完全同步 · 🎨 视觉风格统一 · ⚡ 交互体验优化 · 📐 布局智能适配</p>
+                    <div class="mt-6 bg-white/5 rounded-2xl p-6">
+                        <h3 class="text-2xl font-bold mb-4 text-center">🌟 核心亮点功能</h3>
+                        <div class="grid grid-cols-2 gap-6 text-sm">
+                            <div>
+                                <h4 class="font-bold text-yellow-300 mb-2">❤️ 开发者赞赏系统</h4>
+                                <p>• 完全免费使用所有功能</p>
+                                <p>• 多档位自愿赞赏支持</p>
+                                <p>• 纯粹表达感谢和鼓励</p>
+                                <p>• 助力产品持续优化改进</p>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-blue-300 mb-2">📝 多次感受评分系统</h4>
+                                <p>• 事件记录后追加多次感受</p>
+                                <p>• 独立评分和心情标签</p>
+                                <p>• 互动评论与伙伴交流</p>
+                                <p>• 时间线展示体验演变</p>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-green-300 mb-2">👤 简约丰富个人中心</h4>
+                                <p>• 渐变背景个人信息展示</p>
+                                <p>• 数据统计与成就系统</p>
+                                <p>• 快捷操作与设置整合</p>
+                                <p>• 会员状态与帮助反馈</p>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-purple-300 mb-2">📅 时光日历视图</h4>
+                                <p>• 月/周/日多维度时间展示</p>
+                                <p>• 分类颜色标记记录分布</p>
+                                <p>• 当日记录快速查看编辑</p>
+                                <p>• 月度统计与趋势分析</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 

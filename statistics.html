@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据统计</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif;
+        }
+        .card-shadow {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .stats-gradient {
+            background: linear-gradient(135deg, #ff6b95 0%, #ff8a9b 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- iOS 状态栏 -->
+    <div class="bg-white px-6 pt-3 pb-1">
+        <div class="flex justify-between items-center text-black text-sm font-medium">
+            <span>9:41</span>
+            <div class="flex items-center space-x-1">
+                <i class="fas fa-signal text-xs"></i>
+                <i class="fas fa-wifi text-xs"></i>
+                <div class="w-6 h-3 border border-black rounded-sm">
+                    <div class="w-4 h-2 bg-black rounded-sm m-0.5"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 头部 -->
+    <div class="bg-white px-6 py-4">
+        <div class="flex items-center justify-between">
+            <div>
+                <h1 class="text-2xl font-bold text-gray-900">数据统计</h1>
+                <p class="text-gray-500 text-sm">洞察你的生活数据趋势</p>
+            </div>
+            <div class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center">
+                <i class="fas fa-filter text-gray-500"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- 主内容 -->
+    <div class="flex-1 pb-20">
+        <!-- 时间选择器 -->
+        <div class="px-6 py-2">
+            <div class="flex items-center justify-center space-x-4">
+                <button class="bg-white px-4 py-2 rounded-full text-sm font-medium card-shadow">全部</button>
+                <button class="stats-gradient px-4 py-2 rounded-full text-white text-sm font-medium">本周</button>
+                <button class="bg-white px-4 py-2 rounded-full text-sm font-medium card-shadow">本月</button>
+            </div>
+        </div>
+
+        <!-- 本月统计卡片 -->
+        <div class="px-6 py-4">
+            <div class="stats-gradient rounded-3xl p-6 card-shadow">
+                <div class="text-white">
+                    <h2 class="text-lg font-semibold mb-6">本月统计</h2>
+                    
+                    <div class="grid grid-cols-3 gap-4 text-center">
+                        <div>
+                            <div class="text-2xl font-bold">156</div>
+                            <div class="text-white/80 text-sm">记录数</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold">28</div>
+                            <div class="text-white/80 text-sm">活跃天数</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold">4.2</div>
+                            <div class="text-white/80 text-sm">平均分数</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 分类分布 -->
+        <div class="px-6 py-4">
+            <h3 class="text-lg font-semibold text-gray-900 mb-4">分类分布</h3>
+            
+            <div class="bg-white rounded-3xl p-6 card-shadow">
+                <div class="space-y-4">
+                    <!-- 影音娱乐 -->
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                            <span class="text-gray-900 font-medium">影音娱乐</span>
+                        </div>
+                        <span class="text-gray-600 font-semibold">42</span>
+                    </div>
+                    <div class="w-full bg-gray-100 rounded-full h-2">
+                        <div class="bg-red-500 h-2 rounded-full" style="width: 45%"></div>
+                    </div>
+
+                    <!-- 美食品鉴 -->
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-3 h-3 bg-orange-500 rounded-full"></div>
+                            <span class="text-gray-900 font-medium">美食品鉴</span>
+                        </div>
+                        <span class="text-gray-600 font-semibold">38</span>
+                    </div>
+                    <div class="w-full bg-gray-100 rounded-full h-2">
+                        <div class="bg-orange-500 h-2 rounded-full" style="width: 38%"></div>
+                    </div>
+
+                    <!-- 阅读学习 -->
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                            <span class="text-gray-900 font-medium">阅读学习</span>
+                        </div>
+                        <span class="text-gray-600 font-semibold">32</span>
+                    </div>
+                    <div class="w-full bg-gray-100 rounded-full h-2">
+                        <div class="bg-green-500 h-2 rounded-full" style="width: 32%"></div>
+                    </div>
+
+                    <!-- 户外运动 -->
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-3 h-3 bg-blue-500 rounded-full"></div>
+                            <span class="text-gray-900 font-medium">户外运动</span>
+                        </div>
+                        <span class="text-gray-600 font-semibold">24</span>
+                    </div>
+                    <div class="w-full bg-gray-100 rounded-full h-2">
+                        <div class="bg-blue-500 h-2 rounded-full" style="width: 24%"></div>
+                    </div>
+
+                    <!-- 旅行探索 -->
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-3 h-3 bg-purple-500 rounded-full"></div>
+                            <span class="text-gray-900 font-medium">旅行探索</span>
+                        </div>
+                        <span class="text-gray-600 font-semibold">12</span>
+                    </div>
+                    <div class="w-full bg-gray-100 rounded-full h-2">
+                        <div class="bg-purple-500 h-2 rounded-full" style="width: 12%"></div>
+                    </div>
+
+                    <!-- 艺术文化 -->
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-3 h-3 bg-pink-500 rounded-full"></div>
+                            <span class="text-gray-900 font-medium">艺术文化</span>
+                        </div>
+                        <span class="text-gray-600 font-semibold">8</span>
+                    </div>
+                    <div class="w-full bg-gray-100 rounded-full h-2">
+                        <div class="bg-pink-500 h-2 rounded-full" style="width: 8%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 活跃时间分布 -->
+        <div class="px-6 py-4">
+            <h3 class="text-lg font-semibold text-gray-900 mb-4">活跃时间分布</h3>
+            
+            <div class="bg-white rounded-3xl p-6 card-shadow">
+                <div class="flex justify-between items-end space-x-2">
+                    <!-- 星期一 -->
+                    <div class="flex-1 text-center">
+                        <div class="h-20 bg-gray-100 rounded-t-lg mb-2 relative">
+                            <div class="absolute bottom-0 left-0 right-0 bg-blue-500 rounded-t-lg" style="height: 60%"></div>
+                        </div>
+                        <span class="text-xs text-gray-500">周一</span>
+                    </div>
+
+                    <!-- 星期二 -->
+                    <div class="flex-1 text-center">
+                        <div class="h-20 bg-gray-100 rounded-t-lg mb-2 relative">
+                            <div class="absolute bottom-0 left-0 right-0 bg-blue-500 rounded-t-lg" style="height: 80%"></div>
+                        </div>
+                        <span class="text-xs text-gray-500">周二</span>
+                    </div>
+
+                    <!-- 星期三 -->
+                    <div class="flex-1 text-center">
+                        <div class="h-20 bg-gray-100 rounded-t-lg mb-2 relative">
+                            <div class="absolute bottom-0 left-0 right-0 bg-blue-500 rounded-t-lg" style="height: 40%"></div>
+                        </div>
+                        <span class="text-xs text-gray-500">周三</span>
+                    </div>
+
+                    <!-- 星期四 -->
+                    <div class="flex-1 text-center">
+                        <div class="h-20 bg-gray-100 rounded-t-lg mb-2 relative">
+                            <div class="absolute bottom-0 left-0 right-0 bg-blue-500 rounded-t-lg" style="height: 90%"></div>
+                        </div>
+                        <span class="text-xs text-gray-500">周四</span>
+                    </div>
+
+                    <!-- 星期五 -->
+                    <div class="flex-1 text-center">
+                        <div class="h-20 bg-gray-100 rounded-t-lg mb-2 relative">
+                            <div class="absolute bottom-0 left-0 right-0 bg-blue-500 rounded-t-lg" style="height: 70%"></div>
+                        </div>
+                        <span class="text-xs text-gray-500">周五</span>
+                    </div>
+
+                    <!-- 星期六 -->
+                    <div class="flex-1 text-center">
+                        <div class="h-20 bg-gray-100 rounded-t-lg mb-2 relative">
+                            <div class="absolute bottom-0 left-0 right-0 bg-blue-500 rounded-t-lg" style="height: 100%"></div>
+                        </div>
+                        <span class="text-xs text-gray-500">周六</span>
+                    </div>
+
+                    <!-- 星期日 -->
+                    <div class="flex-1 text-center">
+                        <div class="h-20 bg-gray-100 rounded-t-lg mb-2 relative">
+                            <div class="absolute bottom-0 left-0 right-0 bg-blue-500 rounded-t-lg" style="height: 85%"></div>
+                        </div>
+                        <span class="text-xs text-gray-500">周日</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部导航栏 -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-100">
+        <div class="flex justify-around items-center py-2">
+            <div class="flex flex-col items-center py-1 px-3">
+                <i class="fas fa-home text-gray-400 text-lg mb-1"></i>
+                <span class="text-gray-400 text-xs">首页</span>
+            </div>
+            <div class="flex flex-col items-center py-1 px-3">
+                <i class="fas fa-th text-gray-400 text-lg mb-1"></i>
+                <span class="text-gray-400 text-xs">分类</span>
+            </div>
+            <div class="flex flex-col items-center py-1 px-3">
+                <i class="fas fa-chart-bar text-blue-500 text-lg mb-1"></i>
+                <span class="text-blue-500 text-xs font-medium">统计</span>
+            </div>
+            <div class="flex flex-col items-center py-1 px-3">
+                <i class="fas fa-user text-gray-400 text-lg mb-1"></i>
+                <span class="text-gray-400 text-xs">我的</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 

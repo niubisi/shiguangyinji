@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>分类设置 - 时光印记</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif;
+        }
+        .card-shadow {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- iOS状态栏 -->
+    <div class="bg-white px-4 pt-3 pb-2">
+        <div class="flex justify-between items-center text-black text-sm font-medium">
+            <span>9:41</span>
+            <div class="flex items-center space-x-1">
+                <i class="fas fa-signal"></i>
+                <i class="fas fa-wifi"></i>
+                <i class="fas fa-battery-three-quarters"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- 导航栏 -->
+    <div class="bg-white px-4 py-3 border-b border-gray-100">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <i class="fas fa-arrow-left text-gray-600 text-lg"></i>
+                <div>
+                    <h1 class="text-lg font-bold text-gray-900">分类设置</h1>
+                    <p class="text-sm text-gray-500">个性化你的分类样式</p>
+                </div>
+            </div>
+            <button class="btn-gradient px-4 py-2 rounded-lg text-white text-sm font-medium">
+                <i class="fas fa-plus mr-1"></i>新建分类
+            </button>
+        </div>
+    </div>
+
+    <div class="pb-20">
+        <!-- 分类列表 -->
+        <div class="px-4 py-4 space-y-4">
+            <!-- 影音娱乐 -->
+            <div class="bg-white rounded-2xl p-4 card-shadow">
+                <div class="flex items-center space-x-4">
+                    <!-- 自定义图标 -->
+                    <div class="relative">
+                        <div class="w-16 h-16 bg-red-100 rounded-2xl overflow-hidden flex items-center justify-center">
+                            <img src="https://images.unsplash.com/photo-1489599316546-1c5d581d2a42?w=100&h=100&fit=crop" alt="影音娱乐" class="w-full h-full object-cover">
+                        </div>
+                        <button class="absolute -bottom-1 -right-1 w-6 h-6 bg-red-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-image text-white text-xs"></i>
+                        </button>
+                    </div>
+                    
+                    <!-- 基本信息 -->
+                    <div class="flex-1">
+                        <h3 class="text-lg font-semibold text-gray-900">影音娱乐</h3>
+                        <p class="text-sm text-gray-500 mb-2">电影、电视剧、音乐等</p>
+                        
+                        <!-- 统计信息 -->
+                        <div class="flex items-center space-x-4 text-xs text-gray-400">
+                            <span>已记录 156次</span>
+                            <span>平均评分 4.6</span>
+                        </div>
+                    </div>
+                    
+                    <!-- 操作按钮 -->
+                    <div class="flex items-center space-x-2">
+                        <button class="w-8 h-8 bg-gray-100 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-edit text-gray-600 text-sm"></i>
+                        </button>
+                        <button class="w-8 h-8 bg-red-100 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-trash text-red-500 text-sm"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- 详细设置 -->
+                <div class="mt-4 pt-4 border-t border-gray-100">
+                    <!-- 颜色主题 -->
+                    <div class="mb-4">
+                        <h4 class="text-sm font-medium text-gray-900 mb-2">颜色主题</h4>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-red-500 rounded-full border-2 border-red-600 cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-orange-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-yellow-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-green-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-blue-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-purple-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-pink-500 rounded-full cursor-pointer"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- 图标选择 -->
+                    <div class="mb-4">
+                        <h4 class="text-sm font-medium text-gray-900 mb-2">默认图标</h4>
+                        <div class="grid grid-cols-6 gap-2">
+                            <div class="w-10 h-10 bg-red-100 rounded-xl flex items-center justify-center cursor-pointer border-2 border-red-300">
+                                <i class="fas fa-film text-red-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-red-100 rounded-xl flex items-center justify-center cursor-pointer">
+                                <i class="fas fa-tv text-red-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-red-100 rounded-xl flex items-center justify-center cursor-pointer">
+                                <i class="fas fa-music text-red-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-red-100 rounded-xl flex items-center justify-center cursor-pointer">
+                                <i class="fas fa-video text-red-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-red-100 rounded-xl flex items-center justify-center cursor-pointer">
+                                <i class="fas fa-play text-red-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-red-100 rounded-xl flex items-center justify-center cursor-pointer border border-dashed border-red-300">
+                                <i class="fas fa-plus text-red-400 text-sm"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 子分类 -->
+                    <div>
+                        <h4 class="text-sm font-medium text-gray-900 mb-2">子分类</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-red-100 text-red-600 px-2 py-1 rounded-lg text-xs">电影</span>
+                            <span class="bg-red-100 text-red-600 px-2 py-1 rounded-lg text-xs">电视剧</span>
+                            <span class="bg-red-100 text-red-600 px-2 py-1 rounded-lg text-xs">音乐</span>
+                            <span class="bg-red-100 text-red-600 px-2 py-1 rounded-lg text-xs">综艺</span>
+                            <button class="bg-gray-100 text-gray-500 px-2 py-1 rounded-lg text-xs border border-dashed border-gray-300">
+                                <i class="fas fa-plus mr-1"></i>添加
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 美食品鉴 -->
+            <div class="bg-white rounded-2xl p-4 card-shadow">
+                <div class="flex items-center space-x-4">
+                    <div class="relative">
+                        <div class="w-16 h-16 bg-orange-100 rounded-2xl overflow-hidden flex items-center justify-center">
+                            <img src="https://images.unsplash.com/photo-1481833761820-0509d3217039?w=100&h=100&fit=crop" alt="美食品鉴" class="w-full h-full object-cover">
+                        </div>
+                        <button class="absolute -bottom-1 -right-1 w-6 h-6 bg-orange-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-image text-white text-xs"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="flex-1">
+                        <h3 class="text-lg font-semibold text-gray-900">美食品鉴</h3>
+                        <p class="text-sm text-gray-500 mb-2">餐厅探店、烹饪体验</p>
+                        
+                        <div class="flex items-center space-x-4 text-xs text-gray-400">
+                            <span>已记录 89次</span>
+                            <span>平均评分 4.3</span>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center space-x-2">
+                        <button class="w-8 h-8 bg-gray-100 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-edit text-gray-600 text-sm"></i>
+                        </button>
+                        <button class="w-8 h-8 bg-red-100 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-trash text-red-500 text-sm"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="mt-4 pt-4 border-t border-gray-100">
+                    <div class="mb-4">
+                        <h4 class="text-sm font-medium text-gray-900 mb-2">颜色主题</h4>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-red-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-orange-500 rounded-full border-2 border-orange-600 cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-yellow-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-green-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-blue-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-purple-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-pink-500 rounded-full cursor-pointer"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h4 class="text-sm font-medium text-gray-900 mb-2">默认图标</h4>
+                        <div class="grid grid-cols-6 gap-2">
+                            <div class="w-10 h-10 bg-orange-100 rounded-xl flex items-center justify-center cursor-pointer border-2 border-orange-300">
+                                <i class="fas fa-utensils text-orange-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-orange-100 rounded-xl flex items-center justify-center cursor-pointer">
+                                <i class="fas fa-coffee text-orange-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-orange-100 rounded-xl flex items-center justify-center cursor-pointer">
+                                <i class="fas fa-hamburger text-orange-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-orange-100 rounded-xl flex items-center justify-center cursor-pointer">
+                                <i class="fas fa-pizza-slice text-orange-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-orange-100 rounded-xl flex items-center justify-center cursor-pointer">
+                                <i class="fas fa-wine-glass text-orange-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-orange-100 rounded-xl flex items-center justify-center cursor-pointer border border-dashed border-orange-300">
+                                <i class="fas fa-plus text-orange-400 text-sm"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-sm font-medium text-gray-900 mb-2">子分类</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-orange-100 text-orange-600 px-2 py-1 rounded-lg text-xs">中餐</span>
+                            <span class="bg-orange-100 text-orange-600 px-2 py-1 rounded-lg text-xs">西餐</span>
+                            <span class="bg-orange-100 text-orange-600 px-2 py-1 rounded-lg text-xs">日韩料理</span>
+                            <span class="bg-orange-100 text-orange-600 px-2 py-1 rounded-lg text-xs">甜品</span>
+                            <span class="bg-orange-100 text-orange-600 px-2 py-1 rounded-lg text-xs">自制料理</span>
+                            <button class="bg-gray-100 text-gray-500 px-2 py-1 rounded-lg text-xs border border-dashed border-gray-300">
+                                <i class="fas fa-plus mr-1"></i>添加
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 阅读学习 -->
+            <div class="bg-white rounded-2xl p-4 card-shadow">
+                <div class="flex items-center space-x-4">
+                    <div class="relative">
+                        <div class="w-16 h-16 bg-green-100 rounded-2xl overflow-hidden flex items-center justify-center">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="阅读学习" class="w-full h-full object-cover">
+                        </div>
+                        <button class="absolute -bottom-1 -right-1 w-6 h-6 bg-green-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-image text-white text-xs"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="flex-1">
+                        <h3 class="text-lg font-semibold text-gray-900">阅读学习</h3>
+                        <p class="text-sm text-gray-500 mb-2">书籍、文章、课程学习</p>
+                        
+                        <div class="flex items-center space-x-4 text-xs text-gray-400">
+                            <span>已记录 67次</span>
+                            <span>平均评分 4.5</span>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center space-x-2">
+                        <button class="w-8 h-8 bg-gray-100 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-edit text-gray-600 text-sm"></i>
+                        </button>
+                        <button class="w-8 h-8 bg-red-100 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-trash text-red-500 text-sm"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="mt-4 pt-4 border-t border-gray-100">
+                    <div class="mb-4">
+                        <h4 class="text-sm font-medium text-gray-900 mb-2">颜色主题</h4>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-red-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-orange-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-yellow-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-green-500 rounded-full border-2 border-green-600 cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-blue-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-purple-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-pink-500 rounded-full cursor-pointer"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h4 class="text-sm font-medium text-gray-900 mb-2">默认图标</h4>
+                        <div class="grid grid-cols-6 gap-2">
+                            <div class="w-10 h-10 bg-green-100 rounded-xl flex items-center justify-center cursor-pointer border-2 border-green-300">
+                                <i class="fas fa-book text-green-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-green-100 rounded-xl flex items-center justify-center cursor-pointer">
+                                <i class="fas fa-graduation-cap text-green-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-green-100 rounded-xl flex items-center justify-center cursor-pointer">
+                                <i class="fas fa-bookmark text-green-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-green-100 rounded-xl flex items-center justify-center cursor-pointer">
+                                <i class="fas fa-pen text-green-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-green-100 rounded-xl flex items-center justify-center cursor-pointer">
+                                <i class="fas fa-lightbulb text-green-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-green-100 rounded-xl flex items-center justify-center cursor-pointer border border-dashed border-green-300">
+                                <i class="fas fa-plus text-green-400 text-sm"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-sm font-medium text-gray-900 mb-2">子分类</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-green-100 text-green-600 px-2 py-1 rounded-lg text-xs">小说</span>
+                            <span class="bg-green-100 text-green-600 px-2 py-1 rounded-lg text-xs">非虚构</span>
+                            <span class="bg-green-100 text-green-600 px-2 py-1 rounded-lg text-xs">在线课程</span>
+                            <span class="bg-green-100 text-green-600 px-2 py-1 rounded-lg text-xs">文章</span>
+                            <button class="bg-gray-100 text-gray-500 px-2 py-1 rounded-lg text-xs border border-dashed border-gray-300">
+                                <i class="fas fa-plus mr-1"></i>添加
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 户外运动 -->
+            <div class="bg-white rounded-2xl p-4 card-shadow">
+                <div class="flex items-center space-x-4">
+                    <div class="relative">
+                        <div class="w-16 h-16 bg-blue-100 rounded-2xl overflow-hidden flex items-center justify-center">
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=100&h=100&fit=crop" alt="户外运动" class="w-full h-full object-cover">
+                        </div>
+                        <button class="absolute -bottom-1 -right-1 w-6 h-6 bg-blue-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-image text-white text-xs"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="flex-1">
+                        <h3 class="text-lg font-semibold text-gray-900">户外运动</h3>
+                        <p class="text-sm text-gray-500 mb-2">健身、跑步、登山等</p>
+                        
+                        <div class="flex items-center space-x-4 text-xs text-gray-400">
+                            <span>已记录 45次</span>
+                            <span>平均评分 4.2</span>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center space-x-2">
+                        <button class="w-8 h-8 bg-gray-100 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-edit text-gray-600 text-sm"></i>
+                        </button>
+                        <button class="w-8 h-8 bg-red-100 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-trash text-red-500 text-sm"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="mt-4 pt-4 border-t border-gray-100">
+                    <div class="mb-4">
+                        <h4 class="text-sm font-medium text-gray-900 mb-2">颜色主题</h4>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-red-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-orange-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-yellow-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-green-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-blue-500 rounded-full border-2 border-blue-600 cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-purple-500 rounded-full cursor-pointer"></div>
+                            <div class="w-8 h-8 bg-pink-500 rounded-full cursor-pointer"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h4 class="text-sm font-medium text-gray-900 mb-2">默认图标</h4>
+                        <div class="grid grid-cols-6 gap-2">
+                            <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center cursor-pointer border-2 border-blue-300">
+                                <i class="fas fa-running text-blue-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center cursor-pointer">
+                                <i class="fas fa-dumbbell text-blue-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center cursor-pointer">
+                                <i class="fas fa-mountain text-blue-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center cursor-pointer">
+                                <i class="fas fa-bicycle text-blue-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center cursor-pointer">
+                                <i class="fas fa-swimmer text-blue-500"></i>
+                            </div>
+                            <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center cursor-pointer border border-dashed border-blue-300">
+                                <i class="fas fa-plus text-blue-400 text-sm"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-sm font-medium text-gray-900 mb-2">子分类</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-blue-100 text-blue-600 px-2 py-1 rounded-lg text-xs">跑步</span>
+                            <span class="bg-blue-100 text-blue-600 px-2 py-1 rounded-lg text-xs">健身</span>
+                            <span class="bg-blue-100 text-blue-600 px-2 py-1 rounded-lg text-xs">登山</span>
+                            <span class="bg-blue-100 text-blue-600 px-2 py-1 rounded-lg text-xs">游泳</span>
+                            <span class="bg-blue-100 text-blue-600 px-2 py-1 rounded-lg text-xs">骑行</span>
+                            <button class="bg-gray-100 text-gray-500 px-2 py-1 rounded-lg text-xs border border-dashed border-gray-300">
+                                <i class="fas fa-plus mr-1"></i>添加
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 添加新分类 -->
+            <div class="bg-white rounded-2xl p-6 card-shadow border-2 border-dashed border-gray-200">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center mx-auto mb-3">
+                        <i class="fas fa-plus text-gray-400 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-medium text-gray-900 mb-2">创建新分类</h3>
+                    <p class="text-sm text-gray-500 mb-4">个性化你的记录分类</p>
+                    <button class="btn-gradient px-6 py-3 rounded-xl text-white font-medium">
+                        <i class="fas fa-plus mr-2"></i>立即创建
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 全局设置 -->
+        <div class="px-4">
+            <div class="bg-white rounded-2xl p-4 card-shadow">
+                <h3 class="text-base font-semibold text-gray-900 mb-4">全局设置</h3>
+                
+                <!-- 默认主题 -->
+                <div class="mb-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-sm font-medium text-gray-900">默认配色方案</span>
+                        <span class="text-sm text-gray-500">自动跟随系统</span>
+                    </div>
+                    <div class="bg-gray-50 rounded-xl p-3">
+                        <div class="flex items-center space-x-4">
+                            <div class="text-center">
+                                <div class="w-12 h-8 bg-gradient-to-r from-blue-500 to-purple-600 rounded-lg mb-2"></div>
+                                <span class="text-xs text-gray-600">渐变</span>
+                            </div>
+                            <div class="text-center">
+                                <div class="w-12 h-8 bg-gray-900 rounded-lg mb-2"></div>
+                                <span class="text-xs text-gray-600">深色</span>
+                            </div>
+                            <div class="text-center">
+                                <div class="w-12 h-8 bg-white border rounded-lg mb-2"></div>
+                                <span class="text-xs text-gray-600">浅色</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 图标风格 -->
+                <div class="mb-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-sm font-medium text-gray-900">图标风格</span>
+                        <span class="text-sm text-gray-500">现代圆角</span>
+                    </div>
+                    <div class="bg-gray-50 rounded-xl p-3">
+                        <div class="flex items-center space-x-4">
+                            <div class="text-center">
+                                <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center mb-2">
+                                    <i class="fas fa-heart text-blue-500"></i>
+                                </div>
+                                <span class="text-xs text-gray-600">圆角</span>
+                            </div>
+                            <div class="text-center">
+                                <div class="w-10 h-10 bg-blue-100 rounded flex items-center justify-center mb-2">
+                                    <i class="fas fa-heart text-blue-500"></i>
+                                </div>
+                                <span class="text-xs text-gray-600">方角</span>
+                            </div>
+                            <div class="text-center">
+                                <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center mb-2">
+                                    <i class="fas fa-heart text-blue-500"></i>
+                                </div>
+                                <span class="text-xs text-gray-600">圆形</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 分类排序 -->
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-sm font-medium text-gray-900">分类排序</span>
+                        <button class="text-blue-500 text-sm">自定义</button>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="flex items-center justify-between bg-gray-50 p-2 rounded-lg">
+                            <div class="flex items-center space-x-2">
+                                <div class="w-4 h-4 bg-red-500 rounded"></div>
+                                <span class="text-sm text-gray-900">影音娱乐</span>
+                            </div>
+                            <i class="fas fa-grip-vertical text-gray-400"></i>
+                        </div>
+                        <div class="flex items-center justify-between bg-gray-50 p-2 rounded-lg">
+                            <div class="flex items-center space-x-2">
+                                <div class="w-4 h-4 bg-orange-500 rounded"></div>
+                                <span class="text-sm text-gray-900">美食品鉴</span>
+                            </div>
+                            <i class="fas fa-grip-vertical text-gray-400"></i>
+                        </div>
+                        <div class="flex items-center justify-between bg-gray-50 p-2 rounded-lg">
+                            <div class="flex items-center space-x-2">
+                                <div class="w-4 h-4 bg-green-500 rounded"></div>
+                                <span class="text-sm text-gray-900">阅读学习</span>
+                            </div>
+                            <i class="fas fa-grip-vertical text-gray-400"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部导航 -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-100 px-4 py-2">
+        <div class="flex justify-around">
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-home text-gray-400"></i>
+                <span class="text-xs text-gray-400">首页</span>
+            </div>
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-th text-blue-500"></i>
+                <span class="text-xs text-blue-500">分类</span>
+            </div>
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-plus-circle text-gray-400"></i>
+                <span class="text-xs text-gray-400">记录</span>
+            </div>
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-chart-bar text-gray-400"></i>
+                <span class="text-xs text-gray-400">统计</span>
+            </div>
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-user text-gray-400"></i>
+                <span class="text-xs text-gray-400">我的</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 

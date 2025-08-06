@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人中心 - 时光印记</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif;
+        }
+        .card-shadow {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .profile-gradient {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+        }
+        .stats-gradient {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- iOS状态栏 -->
+    <div class="bg-white px-4 pt-3 pb-2">
+        <div class="flex justify-between items-center text-black text-sm font-medium">
+            <span>9:41</span>
+            <div class="flex items-center space-x-1">
+                <i class="fas fa-signal"></i>
+                <i class="fas fa-wifi"></i>
+                <i class="fas fa-battery-three-quarters"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="pb-20">
+        <!-- 用户信息头部 -->
+        <div class="relative">
+            <div class="profile-gradient px-4 py-8 text-gray-800">
+                <div class="flex items-center space-x-4">
+                    <!-- 头像 -->
+                    <div class="relative">
+                        <div class="w-20 h-20 rounded-2xl overflow-hidden border-4 border-white shadow-lg">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b547?w=200&h=200&fit=crop&face=1" alt="用户头像" class="w-full h-full object-cover">
+                        </div>
+                        <!-- 活跃标识 -->
+                        <div class="absolute -bottom-1 -right-1 w-6 h-6 bg-green-400 rounded-full flex items-center justify-center border-2 border-white">
+                            <i class="fas fa-check text-white text-xs"></i>
+                        </div>
+                    </div>
+                    
+                    <!-- 基本信息 -->
+                    <div class="flex-1">
+                        <h2 class="text-xl font-bold text-gray-900 mb-1">时光记录者</h2>
+                        <p class="text-sm text-gray-600 mb-2">记录生活，收藏美好</p>
+                        <div class="flex items-center space-x-4 text-sm">
+                            <div class="flex items-center space-x-1">
+                                <i class="fas fa-calendar text-gray-600"></i>
+                                <span class="text-gray-600">加入365天</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <i class="fas fa-map-marker-alt text-gray-600"></i>
+                                <span class="text-gray-600">北京</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 编辑按钮 -->
+                    <button class="w-10 h-10 bg-white/80 backdrop-blur-sm rounded-xl flex items-center justify-center">
+                        <i class="fas fa-edit text-gray-600"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- 波浪装饰 -->
+            <div class="absolute bottom-0 left-0 right-0">
+                <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-6">
+                    <path d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,96C960,96,1056,96,1152,112C1248,128,1344,160,1392,176L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z" fill="#f9fafb"/>
+                </svg>
+            </div>
+        </div>
+
+        <!-- 数据统计 -->
+        <div class="px-4 -mt-4 mb-6">
+            <div class="bg-white rounded-2xl p-4 card-shadow">
+                <h3 class="text-base font-semibold text-gray-900 mb-4">我的数据</h3>
+                <div class="grid grid-cols-4 gap-4">
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mx-auto mb-2">
+                            <i class="fas fa-book text-blue-500 text-lg"></i>
+                        </div>
+                        <div class="text-lg font-bold text-gray-900">156</div>
+                        <div class="text-xs text-gray-500">总记录</div>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mx-auto mb-2">
+                            <i class="fas fa-fire text-green-500 text-lg"></i>
+                        </div>
+                        <div class="text-lg font-bold text-gray-900">23</div>
+                        <div class="text-xs text-gray-500">连续天数</div>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center mx-auto mb-2">
+                            <i class="fas fa-users text-purple-500 text-lg"></i>
+                        </div>
+                        <div class="text-lg font-bold text-gray-900">12</div>
+                        <div class="text-xs text-gray-500">伙伴数</div>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center mx-auto mb-2">
+                            <i class="fas fa-star text-orange-500 text-lg"></i>
+                        </div>
+                        <div class="text-lg font-bold text-gray-900">4.8</div>
+                        <div class="text-xs text-gray-500">平均评分</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 近期成就 -->
+        <div class="px-4 mb-6">
+            <div class="bg-white rounded-2xl p-4 card-shadow">
+                <div class="flex items-center justify-between mb-4">
+                    <h3 class="text-base font-semibold text-gray-900">近期成就</h3>
+                    <button class="text-blue-500 text-sm">查看全部</button>
+                </div>
+                
+                <div class="space-y-3">
+                    <!-- 成就1 -->
+                    <div class="flex items-center space-x-3 p-2 bg-yellow-50 rounded-xl">
+                        <div class="w-10 h-10 bg-yellow-100 rounded-xl flex items-center justify-center">
+                            <i class="fas fa-trophy text-yellow-500"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="text-sm font-medium text-gray-900">记录达人</h4>
+                            <p class="text-xs text-gray-500">连续记录30天</p>
+                        </div>
+                        <span class="text-xs text-yellow-600 bg-yellow-100 px-2 py-1 rounded-lg">新获得</span>
+                    </div>
+                    
+                    <!-- 成就2 -->
+                    <div class="flex items-center space-x-3 p-2 bg-blue-50 rounded-xl">
+                        <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center">
+                            <i class="fas fa-heart text-blue-500"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="text-sm font-medium text-gray-900">社交专家</h4>
+                            <p class="text-xs text-gray-500">与10位伙伴记录经历</p>
+                        </div>
+                        <span class="text-xs text-blue-600 bg-blue-100 px-2 py-1 rounded-lg">2天前</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 快捷操作 -->
+        <div class="px-4 mb-6">
+            <div class="bg-white rounded-2xl p-4 card-shadow">
+                <h3 class="text-base font-semibold text-gray-900 mb-4">快捷操作</h3>
+                <div class="grid grid-cols-3 gap-4">
+                    <button class="flex flex-col items-center p-3 bg-red-50 rounded-xl hover:bg-red-100 transition-colors">
+                        <div class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center mb-2">
+                            <i class="fas fa-heart text-red-500 text-lg"></i>
+                        </div>
+                        <span class="text-sm font-medium text-gray-900">我的收藏</span>
+                    </button>
+                    
+                    <button class="flex flex-col items-center p-3 bg-green-50 rounded-xl hover:bg-green-100 transition-colors">
+                        <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-2">
+                            <i class="fas fa-download text-green-500 text-lg"></i>
+                        </div>
+                        <span class="text-sm font-medium text-gray-900">数据导出</span>
+                    </button>
+                    
+                    <button class="flex flex-col items-center p-3 bg-blue-50 rounded-xl hover:bg-blue-100 transition-colors">
+                        <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mb-2">
+                            <i class="fas fa-share text-blue-500 text-lg"></i>
+                        </div>
+                        <span class="text-sm font-medium text-gray-900">分享应用</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 设置选项 -->
+        <div class="px-4 mb-6">
+            <div class="bg-white rounded-2xl p-4 card-shadow">
+                <h3 class="text-base font-semibold text-gray-900 mb-4">设置</h3>
+                
+                <div class="space-y-1">
+                    <!-- 支持开发者 -->
+                    <button class="w-full flex items-center justify-between p-3 rounded-xl hover:bg-gray-50 transition-colors">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-gradient-to-r from-orange-400 to-pink-400 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-heart text-white"></i>
+                            </div>
+                            <div class="text-left">
+                                <h4 class="text-sm font-medium text-gray-900">支持开发者</h4>
+                                <p class="text-xs text-gray-500">赞赏支持我们持续改进</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <span class="bg-gradient-to-r from-orange-400 to-pink-400 text-white px-2 py-1 rounded-lg text-xs font-medium">❤️</span>
+                            <i class="fas fa-chevron-right text-gray-400 text-sm"></i>
+                        </div>
+                    </button>
+                    
+                    <!-- 伙伴管理 -->
+                    <button class="w-full flex items-center justify-between p-3 rounded-xl hover:bg-gray-50 transition-colors">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-users text-blue-500"></i>
+                            </div>
+                            <div class="text-left">
+                                <h4 class="text-sm font-medium text-gray-900">伙伴管理</h4>
+                                <p class="text-xs text-gray-500">管理你的伙伴信息</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-chevron-right text-gray-400 text-sm"></i>
+                    </button>
+                    
+                    <!-- 分类设置 -->
+                    <button class="w-full flex items-center justify-between p-3 rounded-xl hover:bg-gray-50 transition-colors">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-green-100 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-th text-green-500"></i>
+                            </div>
+                            <div class="text-left">
+                                <h4 class="text-sm font-medium text-gray-900">分类设置</h4>
+                                <p class="text-xs text-gray-500">个性化你的分类</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-chevron-right text-gray-400 text-sm"></i>
+                    </button>
+                    
+                    <!-- 通知设置 -->
+                    <button class="w-full flex items-center justify-between p-3 rounded-xl hover:bg-gray-50 transition-colors">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-orange-100 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-bell text-orange-500"></i>
+                            </div>
+                            <div class="text-left">
+                                <h4 class="text-sm font-medium text-gray-900">通知设置</h4>
+                                <p class="text-xs text-gray-500">管理推送通知</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-chevron-right text-gray-400 text-sm"></i>
+                    </button>
+                    
+                    <!-- 隐私安全 -->
+                    <button class="w-full flex items-center justify-between p-3 rounded-xl hover:bg-gray-50 transition-colors">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-purple-100 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-shield-alt text-purple-500"></i>
+                            </div>
+                            <div class="text-left">
+                                <h4 class="text-sm font-medium text-gray-900">隐私安全</h4>
+                                <p class="text-xs text-gray-500">数据安全设置</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-chevron-right text-gray-400 text-sm"></i>
+                    </button>
+                    
+                    <!-- 应用设置 -->
+                    <button class="w-full flex items-center justify-between p-3 rounded-xl hover:bg-gray-50 transition-colors">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-gray-100 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-cog text-gray-500"></i>
+                            </div>
+                            <div class="text-left">
+                                <h4 class="text-sm font-medium text-gray-900">应用设置</h4>
+                                <p class="text-xs text-gray-500">个性化设置</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-chevron-right text-gray-400 text-sm"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 帮助与反馈 -->
+        <div class="px-4 mb-6">
+            <div class="bg-white rounded-2xl p-4 card-shadow">
+                <h3 class="text-base font-semibold text-gray-900 mb-4">帮助与反馈</h3>
+                
+                <div class="space-y-1">
+                    <button class="w-full flex items-center justify-between p-3 rounded-xl hover:bg-gray-50 transition-colors">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-question-circle text-blue-500"></i>
+                            </div>
+                            <span class="text-sm font-medium text-gray-900">使用帮助</span>
+                        </div>
+                        <i class="fas fa-chevron-right text-gray-400 text-sm"></i>
+                    </button>
+                    
+                    <button class="w-full flex items-center justify-between p-3 rounded-xl hover:bg-gray-50 transition-colors">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-green-100 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-comment text-green-500"></i>
+                            </div>
+                            <span class="text-sm font-medium text-gray-900">意见反馈</span>
+                        </div>
+                        <i class="fas fa-chevron-right text-gray-400 text-sm"></i>
+                    </button>
+                    
+                    <button class="w-full flex items-center justify-between p-3 rounded-xl hover:bg-gray-50 transition-colors">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-yellow-100 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-star text-yellow-500"></i>
+                            </div>
+                            <span class="text-sm font-medium text-gray-900">给应用评分</span>
+                        </div>
+                        <i class="fas fa-chevron-right text-gray-400 text-sm"></i>
+                    </button>
+                    
+                    <button class="w-full flex items-center justify-between p-3 rounded-xl hover:bg-gray-50 transition-colors">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-red-100 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-info-circle text-red-500"></i>
+                            </div>
+                            <span class="text-sm font-medium text-gray-900">关于我们</span>
+                        </div>
+                        <i class="fas fa-chevron-right text-gray-400 text-sm"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 版本信息 -->
+        <div class="px-4 mb-6">
+            <div class="text-center text-gray-400 text-sm">
+                <p>时光印记 v2.1.0</p>
+                <p class="text-xs mt-1">© 2024 Time Imprint. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部导航 -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-100 px-4 py-2">
+        <div class="flex justify-around">
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-home text-gray-400"></i>
+                <span class="text-xs text-gray-400">首页</span>
+            </div>
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-th text-gray-400"></i>
+                <span class="text-xs text-gray-400">分类</span>
+            </div>
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-plus-circle text-gray-400"></i>
+                <span class="text-xs text-gray-400">记录</span>
+            </div>
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-chart-bar text-gray-400"></i>
+                <span class="text-xs text-gray-400">统计</span>
+            </div>
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-user text-blue-500"></i>
+                <span class="text-xs text-blue-500">我的</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 

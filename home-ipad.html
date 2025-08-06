@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>时光印记 iPad版</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif;
+        }
+        .card-shadow {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- iPad状态栏 -->
+    <div class="bg-white px-8 pt-4 pb-2">
+        <div class="flex justify-between items-center text-black text-base font-medium">
+            <span>9:41</span>
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-signal"></i>
+                <i class="fas fa-wifi"></i>
+                <div class="w-8 h-4 border border-black rounded-sm">
+                    <div class="w-6 h-3 bg-black rounded-sm m-0.5"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="flex h-screen">
+        <!-- 侧边导航栏 -->
+        <div class="w-80 bg-white border-r border-gray-100 p-8">
+            <div class="mb-8">
+                <h1 class="text-3xl font-bold text-gray-900 mb-2">时光印记</h1>
+                <p class="text-gray-500">记录生活的美好时光</p>
+            </div>
+            
+            <!-- 快速记录卡片 -->
+            <div class="mb-8">
+                <div class="card-shadow rounded-3xl p-6 btn-gradient">
+                    <div class="text-white">
+                        <h2 class="text-xl font-semibold mb-3">今天有什么新体验？</h2>
+                        <p class="text-white/80 mb-4">记录你的生活点滴</p>
+                        <button class="bg-white/20 hover:bg-white/30 px-6 py-3 rounded-full text-white font-medium backdrop-blur-sm border border-white/20">
+                            <i class="fas fa-edit mr-2"></i>记录一下
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 导航菜单 -->
+            <nav class="space-y-2">
+                <div class="flex items-center space-x-3 px-4 py-3 rounded-2xl bg-blue-50 text-blue-600">
+                    <i class="fas fa-home text-lg"></i>
+                    <span class="font-medium">首页</span>
+                </div>
+                <div class="flex items-center space-x-3 px-4 py-3 rounded-2xl text-gray-600 hover:bg-gray-50">
+                    <i class="fas fa-th text-lg"></i>
+                    <span>分类浏览</span>
+                </div>
+                <div class="flex items-center space-x-3 px-4 py-3 rounded-2xl text-gray-600 hover:bg-gray-50">
+                    <i class="fas fa-chart-bar text-lg"></i>
+                    <span>数据统计</span>
+                </div>
+                <div class="flex items-center space-x-3 px-4 py-3 rounded-2xl text-gray-600 hover:bg-gray-50">
+                    <i class="fas fa-users text-lg"></i>
+                    <span>伙伴管理</span>
+                </div>
+                <div class="flex items-center space-x-3 px-4 py-3 rounded-2xl text-gray-600 hover:bg-gray-50">
+                    <i class="fas fa-clock text-lg"></i>
+                    <span>时间轴</span>
+                </div>
+                <div class="flex items-center space-x-3 px-4 py-3 rounded-2xl text-gray-600 hover:bg-gray-50">
+                    <i class="fas fa-user text-lg"></i>
+                    <span>个人中心</span>
+                </div>
+            </nav>
+        </div>
+
+        <!-- 主内容区域 -->
+        <div class="flex-1 overflow-y-auto">
+            <!-- 头部工具栏 -->
+            <div class="bg-white px-8 py-6 border-b border-gray-100">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-900">最近记录</h2>
+                        <p class="text-gray-500">查看你的最新生活体验</p>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <button class="flex items-center space-x-2 bg-gray-100 hover:bg-gray-200 px-4 py-2 rounded-xl text-gray-600">
+                            <i class="fas fa-search"></i>
+                            <span>搜索</span>
+                        </button>
+                        <button class="btn-primary px-6 py-2 rounded-xl text-white font-medium">
+                            <i class="fas fa-plus mr-2"></i>添加记录
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 记录网格 -->
+            <div class="p-8">
+                <div class="grid grid-cols-2 gap-6">
+                    <!-- 记录项1 -->
+                    <div class="bg-white rounded-3xl p-6 card-shadow">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-20 h-20 rounded-2xl overflow-hidden flex-shrink-0">
+                                <img src="https://images.unsplash.com/photo-1518715068418-b67d8a5c2e12?w=200&h=200&fit=crop" alt="影音娱乐" class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <div class="flex items-center space-x-3 mb-2">
+                                    <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm font-medium">影音娱乐</span>
+                                    <span class="text-orange-500 text-sm font-medium">二刷</span>
+                                </div>
+                                <h3 class="text-xl font-semibold text-gray-900 mb-2">观看《阿凡达：水之道》</h3>
+                                <p class="text-gray-500 mb-3 line-clamp-2">IMAX观影体验，二刷依然震撼画面呈现的是潘多拉星球海洋世界的奇幻景观，每一帧都是艺术品...</p>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-sm text-gray-400">2024年1月8日 19:30</span>
+                                    <div class="flex items-center space-x-4">
+                                        <div class="flex items-center text-yellow-500">
+                                            <i class="fas fa-star mr-1"></i>
+                                            <span class="text-sm font-medium">5.0</span>
+                                        </div>
+                                        <span class="text-sm text-gray-400">与朋友一起</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 记录项2 -->
+                    <div class="bg-white rounded-3xl p-6 card-shadow">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-20 h-20 rounded-2xl overflow-hidden flex-shrink-0">
+                                <img src="https://images.unsplash.com/photo-1481833761820-0509d3217039?w=200&h=200&fit=crop" alt="美食品鉴" class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <div class="flex items-center space-x-3 mb-2">
+                                    <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm font-medium">美食品鉴</span>
+                                </div>
+                                <h3 class="text-xl font-semibold text-gray-900 mb-2">品尝日式拉面</h3>
+                                <p class="text-gray-500 mb-3 line-clamp-2">清淡鲜美，意犹未尽，配菜丰富，鸡蛋半熟刚好的感觉，汤头浓郁但不腻人...</p>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-sm text-gray-400">2024年1月7日 12:30</span>
+                                    <div class="flex items-center space-x-4">
+                                        <div class="flex items-center text-yellow-500">
+                                            <i class="fas fa-star mr-1"></i>
+                                            <span class="text-sm font-medium">4.5</span>
+                                        </div>
+                                        <span class="text-sm text-gray-400">独自享用</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 记录项3 -->
+                    <div class="bg-white rounded-3xl p-6 card-shadow">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-20 h-20 rounded-2xl overflow-hidden flex-shrink-0">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop" alt="阅读学习" class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <div class="flex items-center space-x-3 mb-2">
+                                    <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-medium">阅读学习</span>
+                                </div>
+                                <h3 class="text-xl font-semibold text-gray-900 mb-2">阅读《人类简史》</h3>
+                                <p class="text-gray-500 mb-3 line-clamp-2">深度思考人类文明发展，角度新颖，思维启发性很强，对历史的解读让人耳目一新...</p>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-sm text-gray-400">2024年1月6日 21:00</span>
+                                    <div class="flex items-center space-x-4">
+                                        <div class="flex items-center text-yellow-500">
+                                            <i class="fas fa-star mr-1"></i>
+                                            <span class="text-sm font-medium">4.8</span>
+                                        </div>
+                                        <span class="text-sm text-gray-400">静心阅读</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 记录项4 -->
+                    <div class="bg-white rounded-3xl p-6 card-shadow">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-20 h-20 rounded-2xl overflow-hidden flex-shrink-0">
+                                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=200&h=200&fit=crop" alt="户外运动" class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <div class="flex items-center space-x-3 mb-2">
+                                    <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-medium">户外运动</span>
+                                </div>
+                                <h3 class="text-xl font-semibold text-gray-900 mb-2">晨跑锻炼</h3>
+                                <p class="text-gray-500 mb-3 line-clamp-2">5公里晨跑，空气清新，状态不错，继续坚持健康的生活方式...</p>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-sm text-gray-400">2024年1月5日 7:00</span>
+                                    <div class="flex items-center space-x-4">
+                                        <div class="flex items-center text-yellow-500">
+                                            <i class="fas fa-star mr-1"></i>
+                                            <span class="text-sm font-medium">4.0</span>
+                                        </div>
+                                        <span class="text-sm text-gray-400">独自锻炼</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 

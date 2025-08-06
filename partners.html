@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>伙伴管理</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif;
+        }
+        .card-shadow {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- iOS 状态栏 -->
+    <div class="bg-white px-6 pt-3 pb-1">
+        <div class="flex justify-between items-center text-black text-sm font-medium">
+            <span>9:41</span>
+            <div class="flex items-center space-x-1">
+                <i class="fas fa-signal text-xs"></i>
+                <i class="fas fa-wifi text-xs"></i>
+                <div class="w-6 h-3 border border-black rounded-sm">
+                    <div class="w-4 h-2 bg-black rounded-sm m-0.5"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 头部 -->
+    <div class="bg-white px-6 py-4">
+        <div class="flex items-center justify-between">
+            <div>
+                <h1 class="text-2xl font-bold text-gray-900">伙伴管理</h1>
+                <p class="text-gray-500 text-sm">管理你的伙伴关系</p>
+            </div>
+            <div class="w-10 h-10 rounded-full btn-gradient flex items-center justify-center">
+                <i class="fas fa-plus text-white"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- 主内容 -->
+    <div class="flex-1 pb-20">
+        <!-- 伙伴统计 -->
+        <div class="px-6 py-4">
+            <div class="btn-gradient rounded-3xl p-6 card-shadow">
+                <div class="text-white">
+                    <h2 class="text-lg font-semibold mb-4">伙伴统计</h2>
+                    
+                    <div class="grid grid-cols-3 gap-4 text-center">
+                        <div>
+                            <div class="text-2xl font-bold">24</div>
+                            <div class="text-white/80 text-sm">伙伴数量</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold">156</div>
+                            <div class="text-white/80 text-sm">共同记录</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold">8</div>
+                            <div class="text-white/80 text-sm">活跃伙伴</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 最活跃伙伴 -->
+        <div class="px-6 mb-6">
+            <h3 class="text-lg font-semibold text-gray-900 mb-4">最活跃伙伴</h3>
+            
+            <div class="bg-white rounded-2xl p-4 card-shadow">
+                <div class="flex items-center space-x-4">
+                    <div class="relative">
+                        <div class="w-16 h-16 rounded-full overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&face=1" alt="小明" class="w-full h-full object-cover">
+                        </div>
+                        <div class="absolute -top-1 -right-1 w-6 h-6 bg-yellow-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-crown text-white text-xs"></i>
+                        </div>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="font-semibold text-gray-900">小明</h4>
+                        <p class="text-gray-500 text-sm mb-2">好朋友，一起记录了7次体验</p>
+                        <div class="flex items-center space-x-4 text-xs text-gray-400">
+                            <span>最近活动：观影</span>
+                            <span>关系：好友</span>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-lg font-bold text-blue-500">42</div>
+                        <div class="text-xs text-gray-500">共同记录</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 所有伙伴 -->
+        <div class="px-6">
+            <div class="flex items-center justify-between mb-4">
+                <h3 class="text-lg font-semibold text-gray-900">所有伙伴</h3>
+                <div class="flex space-x-2">
+                    <button class="bg-blue-500 text-white px-3 py-1 rounded-full text-xs">全部</button>
+                    <button class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-xs">朋友</button>
+                    <button class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-xs">家人</button>
+                </div>
+            </div>
+            
+            <div class="space-y-3">
+                <!-- 伙伴1 -->
+                <div class="bg-white rounded-2xl p-4 card-shadow">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-12 h-12 rounded-full overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b547?w=100&h=100&fit=crop&face=1" alt="小红" class="w-full h-full object-cover">
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center space-x-2 mb-1">
+                                <h4 class="font-medium text-gray-900">小红</h4>
+                                <span class="bg-pink-100 text-pink-600 px-2 py-0.5 rounded-full text-xs">美食达人</span>
+                            </div>
+                            <p class="text-gray-500 text-sm">一起记录了23次美食体验</p>
+                            <div class="flex items-center space-x-3 mt-1 text-xs text-gray-400">
+                                <span>关系：朋友</span>
+                                <span>最近：昨天</span>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-sm font-semibold text-gray-900">38</div>
+                            <div class="text-xs text-gray-500">记录</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 伙伴2 -->
+                <div class="bg-white rounded-2xl p-4 card-shadow">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-12 h-12 rounded-full overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&face=1" alt="老王" class="w-full h-full object-cover">
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center space-x-2 mb-1">
+                                <h4 class="font-medium text-gray-900">老王</h4>
+                                <span class="bg-blue-100 text-blue-600 px-2 py-0.5 rounded-full text-xs">运动健将</span>
+                            </div>
+                            <p class="text-gray-500 text-sm">户外运动的好搭档</p>
+                            <div class="flex items-center space-x-3 mt-1 text-xs text-gray-400">
+                                <span>关系：朋友</span>
+                                <span>最近：3天前</span>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-sm font-semibold text-gray-900">24</div>
+                            <div class="text-xs text-gray-500">记录</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 伙伴3 -->
+                <div class="bg-white rounded-2xl p-4 card-shadow">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-12 h-12 rounded-full overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&face=1" alt="小李" class="w-full h-full object-cover">
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center space-x-2 mb-1">
+                                <h4 class="font-medium text-gray-900">小李</h4>
+                                <span class="bg-green-100 text-green-600 px-2 py-0.5 rounded-full text-xs">文艺青年</span>
+                            </div>
+                            <p class="text-gray-500 text-sm">喜欢一起看展览和读书</p>
+                            <div class="flex items-center space-x-3 mt-1 text-xs text-gray-400">
+                                <span>关系：朋友</span>
+                                <span>最近：1周前</span>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-sm font-semibold text-gray-900">18</div>
+                            <div class="text-xs text-gray-500">记录</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 伙伴4 -->
+                <div class="bg-white rounded-2xl p-4 card-shadow">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-12 h-12 rounded-full overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&face=1" alt="小张" class="w-full h-full object-cover">
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center space-x-2 mb-1">
+                                <h4 class="font-medium text-gray-900">小张</h4>
+                                <span class="bg-purple-100 text-purple-600 px-2 py-0.5 rounded-full text-xs">旅行达人</span>
+                            </div>
+                            <p class="text-gray-500 text-sm">一起探索了很多新地方</p>
+                            <div class="flex items-center space-x-3 mt-1 text-xs text-gray-400">
+                                <span>关系：朋友</span>
+                                <span>最近：2周前</span>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-sm font-semibold text-gray-900">15</div>
+                            <div class="text-xs text-gray-500">记录</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部导航栏 -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-100">
+        <div class="flex justify-around items-center py-2">
+            <div class="flex flex-col items-center py-1 px-3">
+                <i class="fas fa-home text-gray-400 text-lg mb-1"></i>
+                <span class="text-gray-400 text-xs">首页</span>
+            </div>
+            <div class="flex flex-col items-center py-1 px-3">
+                <i class="fas fa-th text-gray-400 text-lg mb-1"></i>
+                <span class="text-gray-400 text-xs">分类</span>
+            </div>
+            <div class="flex flex-col items-center py-1 px-3">
+                <i class="fas fa-chart-bar text-gray-400 text-lg mb-1"></i>
+                <span class="text-gray-400 text-xs">统计</span>
+            </div>
+            <div class="flex flex-col items-center py-1 px-3">
+                <i class="fas fa-user text-blue-500 text-lg mb-1"></i>
+                <span class="text-blue-500 text-xs font-medium">我的</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 

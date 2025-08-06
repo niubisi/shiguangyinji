@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>时间轴</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif;
+        }
+        .card-shadow {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        .timeline-line {
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, #e5e7eb, #e5e7eb);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- iOS 状态栏 -->
+    <div class="bg-white px-6 pt-3 pb-1">
+        <div class="flex justify-between items-center text-black text-sm font-medium">
+            <span>9:41</span>
+            <div class="flex items-center space-x-1">
+                <i class="fas fa-signal text-xs"></i>
+                <i class="fas fa-wifi text-xs"></i>
+                <div class="w-6 h-3 border border-black rounded-sm">
+                    <div class="w-4 h-2 bg-black rounded-sm m-0.5"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 头部 -->
+    <div class="bg-white px-6 py-4 border-b border-gray-100">
+        <div class="flex items-center justify-between">
+            <div>
+                <h1 class="text-2xl font-bold text-gray-900">时间轴</h1>
+                <p class="text-gray-500 text-sm">按时间回顾你的记录</p>
+            </div>
+            <div class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center">
+                <i class="fas fa-trash text-gray-500"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- 时间选择 -->
+    <div class="bg-white px-6 py-3 border-b border-gray-100">
+        <div class="flex items-center justify-center space-x-4">
+            <button class="bg-blue-500 text-white px-4 py-2 rounded-full text-sm font-medium">全部时间</button>
+            <button class="bg-gray-100 text-gray-600 px-4 py-2 rounded-full text-sm">2024年</button>
+            <button class="bg-gray-100 text-gray-600 px-4 py-2 rounded-full text-sm">本月</button>
+        </div>
+    </div>
+
+    <!-- 主内容 -->
+    <div class="flex-1 pb-20">
+        <!-- 2024年1月 -->
+        <div class="px-6 py-6">
+            <div class="flex items-center mb-4">
+                <h2 class="text-lg font-semibold text-gray-900">2024年1月</h2>
+                <span class="ml-3 bg-blue-100 text-blue-600 px-2 py-1 rounded-full text-xs">23 条记录</span>
+            </div>
+            
+            <div class="relative">
+                <div class="timeline-line"></div>
+                
+                <div class="space-y-6 ml-12">
+                    <!-- 1月8日 -->
+                    <div class="relative">
+                        <div class="absolute -left-14 top-2 w-6 h-6 bg-red-500 rounded-full border-4 border-white flex items-center justify-center">
+                            <i class="fas fa-film text-white text-xs"></i>
+                        </div>
+                        
+                        <div class="bg-white rounded-2xl p-4 card-shadow">
+                            <div class="flex items-start space-x-3">
+                                <div class="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0">
+                                    <img src="https://images.unsplash.com/photo-1518715068418-b67d8a5c2e12?w=150&h=150&fit=crop" alt="阿凡达" class="w-full h-full object-cover">
+                                </div>
+                                <div class="flex-1 min-w-0">
+                                    <div class="flex items-center space-x-2 mb-1">
+                                        <span class="bg-red-100 text-red-600 px-2 py-0.5 rounded-full text-xs">影音娱乐</span>
+                                        <span class="text-orange-500 text-xs">二刷</span>
+                                    </div>
+                                    <h3 class="font-medium text-gray-900 mb-1">观看《阿凡达：水之道》</h3>
+                                    <p class="text-gray-500 text-sm line-clamp-2">IMAX观影体验，二刷依然震撼画面呈现的是潘多拉星球海洋...</p>
+                                    <div class="flex items-center justify-between mt-2">
+                                        <span class="text-xs text-gray-400">1月8日 19:30</span>
+                                        <div class="flex items-center text-yellow-500">
+                                            <i class="fas fa-star text-xs mr-1"></i>
+                                            <span class="text-xs">5.0</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 1月7日 -->
+                    <div class="relative">
+                        <div class="absolute -left-14 top-2 w-6 h-6 bg-orange-500 rounded-full border-4 border-white flex items-center justify-center">
+                            <i class="fas fa-utensils text-white text-xs"></i>
+                        </div>
+                        
+                        <div class="bg-white rounded-2xl p-4 card-shadow">
+                            <div class="flex items-start space-x-3">
+                                <div class="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0">
+                                    <img src="https://images.unsplash.com/photo-1481833761820-0509d3217039?w=150&h=150&fit=crop" alt="拉面" class="w-full h-full object-cover">
+                                </div>
+                                <div class="flex-1 min-w-0">
+                                    <div class="flex items-center space-x-2 mb-1">
+                                        <span class="bg-orange-100 text-orange-600 px-2 py-0.5 rounded-full text-xs">美食品鉴</span>
+                                    </div>
+                                    <h3 class="font-medium text-gray-900 mb-1">品尝日式拉面</h3>
+                                    <p class="text-gray-500 text-sm line-clamp-2">清淡鲜美，意犹未尽，配菜丰富，鸡蛋半熟刚好的感觉...</p>
+                                    <div class="flex items-center justify-between mt-2">
+                                        <span class="text-xs text-gray-400">1月7日 12:30</span>
+                                        <div class="flex items-center text-yellow-500">
+                                            <i class="fas fa-star text-xs mr-1"></i>
+                                            <span class="text-xs">4.5</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 1月6日 -->
+                    <div class="relative">
+                        <div class="absolute -left-14 top-2 w-6 h-6 bg-green-500 rounded-full border-4 border-white flex items-center justify-center">
+                            <i class="fas fa-book text-white text-xs"></i>
+                        </div>
+                        
+                        <div class="bg-white rounded-2xl p-4 card-shadow">
+                            <div class="flex items-start space-x-3">
+                                <div class="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop" alt="阅读" class="w-full h-full object-cover">
+                                </div>
+                                <div class="flex-1 min-w-0">
+                                    <div class="flex items-center space-x-2 mb-1">
+                                        <span class="bg-green-100 text-green-600 px-2 py-0.5 rounded-full text-xs">阅读学习</span>
+                                    </div>
+                                    <h3 class="font-medium text-gray-900 mb-1">阅读《人类简史》</h3>
+                                    <p class="text-gray-500 text-sm line-clamp-2">深度思考人类文明发展，角度新颖，思维启发性很强...</p>
+                                    <div class="flex items-center justify-between mt-2">
+                                        <span class="text-xs text-gray-400">1月6日 21:00</span>
+                                        <div class="flex items-center text-yellow-500">
+                                            <i class="fas fa-star text-xs mr-1"></i>
+                                            <span class="text-xs">4.8</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 1月5日 -->
+                    <div class="relative">
+                        <div class="absolute -left-14 top-2 w-6 h-6 bg-blue-500 rounded-full border-4 border-white flex items-center justify-center">
+                            <i class="fas fa-running text-white text-xs"></i>
+                        </div>
+                        
+                        <div class="bg-white rounded-2xl p-4 card-shadow">
+                            <div class="flex items-start space-x-3">
+                                <div class="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0">
+                                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=150&h=150&fit=crop" alt="跑步" class="w-full h-full object-cover">
+                                </div>
+                                <div class="flex-1 min-w-0">
+                                    <div class="flex items-center space-x-2 mb-1">
+                                        <span class="bg-blue-100 text-blue-600 px-2 py-0.5 rounded-full text-xs">户外运动</span>
+                                    </div>
+                                    <h3 class="font-medium text-gray-900 mb-1">晨跑锻炼</h3>
+                                    <p class="text-gray-500 text-sm line-clamp-2">5公里晨跑，空气清新，状态不错，继续坚持...</p>
+                                    <div class="flex items-center justify-between mt-2">
+                                        <span class="text-xs text-gray-400">1月5日 7:00</span>
+                                        <div class="flex items-center text-yellow-500">
+                                            <i class="fas fa-star text-xs mr-1"></i>
+                                            <span class="text-xs">4.0</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2023年12月 -->
+        <div class="px-6 py-6 border-t border-gray-100">
+            <div class="flex items-center mb-4">
+                <h2 class="text-lg font-semibold text-gray-900">2023年12月</h2>
+                <span class="ml-3 bg-gray-100 text-gray-600 px-2 py-1 rounded-full text-xs">18 条记录</span>
+            </div>
+            
+            <div class="relative">
+                <div class="timeline-line"></div>
+                
+                <div class="space-y-6 ml-12">
+                    <!-- 12月30日 -->
+                    <div class="relative">
+                        <div class="absolute -left-14 top-2 w-6 h-6 bg-purple-500 rounded-full border-4 border-white flex items-center justify-center">
+                            <i class="fas fa-map-marker-alt text-white text-xs"></i>
+                        </div>
+                        
+                        <div class="bg-white rounded-2xl p-4 card-shadow">
+                            <div class="flex items-start space-x-3">
+                                <div class="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0">
+                                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=150&h=150&fit=crop" alt="旅行" class="w-full h-full object-cover">
+                                </div>
+                                <div class="flex-1 min-w-0">
+                                    <div class="flex items-center space-x-2 mb-1">
+                                        <span class="bg-purple-100 text-purple-600 px-2 py-0.5 rounded-full text-xs">旅行探索</span>
+                                    </div>
+                                    <h3 class="font-medium text-gray-900 mb-1">元旦假期三亚之旅</h3>
+                                    <p class="text-gray-500 text-sm line-clamp-2">阳光沙滩，海浪拍岸，放松身心的完美假期...</p>
+                                    <div class="flex items-center justify-between mt-2">
+                                        <span class="text-xs text-gray-400">12月30日 14:20</span>
+                                        <div class="flex items-center text-yellow-500">
+                                            <i class="fas fa-star text-xs mr-1"></i>
+                                            <span class="text-xs">4.9</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部导航栏 -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-100">
+        <div class="flex justify-around items-center py-2">
+            <div class="flex flex-col items-center py-1 px-3">
+                <i class="fas fa-home text-gray-400 text-lg mb-1"></i>
+                <span class="text-gray-400 text-xs">首页</span>
+            </div>
+            <div class="flex flex-col items-center py-1 px-3">
+                <i class="fas fa-th text-gray-400 text-lg mb-1"></i>
+                <span class="text-gray-400 text-xs">分类</span>
+            </div>
+            <div class="flex flex-col items-center py-1 px-3">
+                <i class="fas fa-chart-bar text-gray-400 text-lg mb-1"></i>
+                <span class="text-gray-400 text-xs">统计</span>
+            </div>
+            <div class="flex flex-col items-center py-1 px-3">
+                <i class="fas fa-user text-gray-400 text-lg mb-1"></i>
+                <span class="text-gray-400 text-xs">我的</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 
